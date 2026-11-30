@@ -1,31 +1,21 @@
 {
-  "fetched_at": "2026-11-30 02:08 AM EST",
+  "fetched_at": "2026-11-30 05:09 PM EST",
   "counts": {
     "raw": 167,
-    "scored": 72,
-    "this_weekend": 0,
-    "next_weekend": 15
+    "scored": 70,
+    "this_weekend": 14,
+    "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=72",
+    "input_count=70",
     "pre_dup_group venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00|src=Manual', 'Holiday Market@2026-12-05 09:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00', 'Holiday Market@2026-12-05 09:00:00']",
-    "output_count=72"
+    "output_count=70"
   ],
   "buckets": {
-    "today": "2026-11-29",
-    "show_last_weekend": false,
+    "today": "2026-11-30",
+    "show_last_weekend": true,
     "this_weekend": {
-      "range": [
-        "2026-11-27",
-        "2026-11-29"
-      ],
-      "events": [],
-      "overflow": [],
-      "weekdays": [],
-      "recurring": []
-    },
-    "next_weekend": {
       "range": [
         "2026-12-04",
         "2026-12-06"
@@ -74,21 +64,6 @@
           "category": "outdoor_festival",
           "score": 0.864,
           "tier": "high",
-          "recurring": false
-        },
-        {
-          "title": "Charleston Antique Crawl",
-          "start": "2026-12-05T09:30:00",
-          "end": null,
-          "venue": "Various",
-          "neighborhood": "Charleston",
-          "url": "https://partiful.com/e/m0J0ASfKzG6z8jLe778K",
-          "description": "The host of the Chattanooga Antique Crawl is bringing the fun to Charleston, SC. Join me for a day of antiquing across FOUR of Charleston's best hidden gems, with round-trip shuttle transportation included. Each guest gets a small goody bag, plus local shop discount cards.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "vintage_market",
-          "score": 0.782,
-          "tier": "medium",
           "recurring": false
         },
         {
@@ -671,7 +646,7 @@
           "end": null,
           "venue": "The Refinery, 1640 Meeting Street Rd., Charleston, SC",
           "neighborhood": "Charleston",
-          "url": "https://www.ticketweb.com/event/beartooth-pure-ecstasy-the-refinery-tickets/14914313",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Beartooth Pure Ecstasy Tour with Don Broco, Magnolia Park, and Windwaker Get ready, Charleston! Beartooth hits The Refinery stage on December 2nd. You already know what that means - voices gone and a room full of people going all in. See you in the pit.",
           "price": null,
           "source": "Holy City Sinner",
@@ -681,13 +656,13 @@
           "recurring": false
         },
         {
-          "title": "Kanika\u00a0Moore\u00a0& The\u00a0Brown Eyed Bois",
+          "title": "Bodhi\u00a0Grease",
           "start": "2026-12-01T18:00:00",
           "end": null,
           "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
           "neighborhood": "James Island",
           "url": "https://charlestonpourhouse.com/",
-          "description": "Kanika Moore & The Brown Eyed Bois > featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Corey Stephens (Motown Throwdown, Broken Speakers, Josh Roberts and the Hinges) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut? , Little Bird ) Charleston Pou\u2026",
+          "description": "Bodhi Grease * James Rubush x Ben Mossman x Jager Soss* Tuesday December 1st 2027 Charleston Pour House Deck Stage 5pm doors 6pm shows 2 x sets $10",
           "price": 10.0,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
@@ -818,21 +793,6 @@
           "recurring": true
         },
         {
-          "title": "Sea Island Farmers Market",
-          "start": "2026-12-05T09:30:00",
-          "end": null,
-          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.seaislandfarmersmarket.com/",
-          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "farmers_market",
-          "score": 0.587,
-          "tier": "medium",
-          "recurring": true
-        },
-        {
           "title": "Tipsy Tour",
           "start": "2026-12-04T11:30:00",
           "end": null,
@@ -849,10 +809,51 @@
         }
       ]
     },
+    "next_weekend": {
+      "range": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "events": [],
+      "overflow": [],
+      "weekdays": [],
+      "recurring": [
+        {
+          "title": "Pour House Farmers Market",
+          "start": "2026-12-13T11:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Weekly Sunday farmers + makers market at the Pour House on James Island. Brunch service running alongside the market.",
+          "price": 0.0,
+          "source": "Manual",
+          "category": "farmers_market",
+          "score": 0.684,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Downtown Charleston Farmers Market",
+          "start": "2026-12-12T08:00:00",
+          "end": null,
+          "venue": "Marion Square, 329 Meeting St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Charleston-Farmers-Market-37",
+          "description": "Charleston's flagship downtown farmers market at Marion Square. Local produce, prepared foods, makers, and live music. Saturdays April through November.",
+          "price": 0.0,
+          "source": "Manual",
+          "category": "farmers_market",
+          "score": 0.655,
+          "tier": "medium",
+          "recurring": true
+        }
+      ]
+    },
     "last_weekend": {
       "range": [
-        "2026-11-20",
-        "2026-11-22"
+        "2026-11-27",
+        "2026-11-29"
       ],
       "events": [],
       "overflow": [],
