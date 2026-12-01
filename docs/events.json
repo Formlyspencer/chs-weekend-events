@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-11-30 05:09 PM EST",
+  "fetched_at": "2026-12-01 10:06 AM EST",
   "counts": {
-    "raw": 167,
-    "scored": 70,
-    "this_weekend": 14,
+    "raw": 169,
+    "scored": 69,
+    "this_weekend": 19,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=70",
+    "input_count=69",
     "pre_dup_group venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00|src=Manual', 'Holiday Market@2026-12-05 09:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00', 'Holiday Market@2026-12-05 09:00:00']",
-    "output_count=70"
+    "output_count=69"
   ],
   "buckets": {
-    "today": "2026-11-30",
+    "today": "2026-12-01",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -32,6 +32,21 @@
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "maker_market",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Tea with Santa",
+          "start": "2026-12-05T11:00:00",
+          "end": null,
+          "venue": "Hotel Bennett, 404 King St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.hotelbennett.com/activities/event-calendar/tea-with-santa-november-28-first-seating?_gl=1*w4cd0l*_up*MQ..*_ga*NjU3MDM4NTY0LjE3OTE4MjgxNTk.*_ga_8B1ECGZCER*czE3OTE4MjgxNTgkbzEkZzEkdDE3OTE4Mjg3NzkkajYwJGwwJGgw",
+          "description": "Tea with Santa - Tea with Santa is a beloved annual event taking place in Camellias that features an array of decadent holiday-inspired treats and a visit from Santa! Guests also enjoy festive teas or optional Champagne upgrades for grown-ups.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
           "score": 0.92,
           "tier": "high",
           "recurring": false
@@ -67,6 +82,21 @@
           "recurring": false
         },
         {
+          "title": "Charleston Antique Crawl",
+          "start": "2026-12-05T09:30:00",
+          "end": null,
+          "venue": "Various",
+          "neighborhood": "Charleston",
+          "url": "https://partiful.com/e/m0J0ASfKzG6z8jLe778K",
+          "description": "The host of the Chattanooga Antique Crawl is bringing the fun to Charleston, SC. Join me for a day of antiquing across FOUR of Charleston's best hidden gems, with round-trip shuttle transportation included. Each guest gets a small goody bag, plus local shop discount cards.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "vintage_market",
+          "score": 0.782,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
           "title": "Holy City Christmas 2026",
           "start": "2026-12-04T18:00:00",
           "end": null,
@@ -78,6 +108,21 @@
           "source": "Holy City Sinner",
           "category": "brewery_event",
           "score": 0.743,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "Santa Brunch Cruises",
+          "start": "2026-12-05T11:00:00",
+          "end": null,
+          "venue": "Aquarium Wharf, 360 Concord Street, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/charleston-harbor-tours-announces-fall-and-holiday-experienc/",
+          "description": "Charleston Harbor Tours is welcoming the fall and holiday seasons with a lineup of experiences on land and water, including wine cruises, Holiday Festival of Lights bus tours and brunch cruises with Santa.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_festival",
+          "score": 0.704,
           "tier": "medium",
           "recurring": false
         },
@@ -112,6 +157,21 @@
           "recurring": false
         },
         {
+          "title": "The Great Charleston Gingerbread House Party & Holiday Market",
+          "start": "2026-12-05T11:00:00",
+          "end": null,
+          "venue": "Music Farm, 32 Ann St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://musicfarm.com/event/the-great-charleston-gingerbread-house-party-holiday-market/",
+          "description": "Get ready for the sweetest house party Charleston has ever seen! Join us for a fun-filled day of decorating mini gingerbread houses and shopping unique finds from local vendors at our holiday market.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.612,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
           "title": "HALOS Toy Drive",
           "start": "2026-12-04T15:00:00",
           "end": null,
@@ -134,6 +194,21 @@
           "neighborhood": "Charleston",
           "url": "https://musicfarm.com/event/2010s-rave-charleston/",
           "description": "Your Favorite Decades are back! 2010s Rave is a full-night celebration of the songs that defined a generation.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.547,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "\"The Chicken Baptizer\" Pre-Order Pickups",
+          "start": "2026-12-05T11:00:00",
+          "end": null,
+          "venue": "The Refinery, 1640 Meeting Street Rd., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/food-bev/the-chicken-baptizer-comes-to-the-refinery-on-dec-5/",
+          "description": "Charleston, The Chicken Baptizer is coming. South Carolina culinary creator Bernard Hardison, better known through B\u2019s Dining Experience, is bringing his 2026 Fall Pop-Up Tour to The Refinery on Saturday, Dec. 5.\u2026",
           "price": null,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
@@ -217,6 +292,38 @@
           "recurring": false
         },
         {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2026-12-05T10:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
+      "overflow": [
+        {
+          "title": "Grounded in Grain, Washed in the Water",
+          "start": "2026-12-05T11:00:00",
+          "end": null,
+          "venue": "Halsey Institute of Contemporary Art at the College of Charleston, 161 Calhoun St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/halsey-institute-to-celebrate-opening-of-grounded-in-grain-w/",
+          "description": "Join the Halsey Institute of Contemporary Art for an opening reception celebrating the exhibition Grounded in Grain, Washed in the Water , guest-curated by Lauren Jackson Harris. Meet the artists and curator and enjoy light refreshments in community with contemporary art lovers.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Hessam Abrisham (Opening Reception)",
           "start": "2026-12-04T17:00:00",
           "end": null,
@@ -230,9 +337,22 @@
           "score": 0.313,
           "tier": "low",
           "recurring": false
-        }
-      ],
-      "overflow": [
+        },
+        {
+          "title": "\"Quiet Absence\"",
+          "start": "2026-12-05T10:00:00",
+          "end": null,
+          "venue": "Meyer Vogl Gallery, 122 Meeting St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/meyer-vogl-gallery-presents-carlos-san-mill%C3%A1n%E2%80%99s-quiet-absenc/",
+          "description": "Meyer Vogl Gallery will present Quiet Absence , a solo exhibition by Spanish painter Carlos San Mill\u00e1n, opening Friday, Dec. 4, and remaining on view through the end of the month.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.313,
+          "tier": "low",
+          "recurring": false
+        },
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-04T10:00:00",
@@ -402,7 +522,7 @@
         },
         {
           "title": "Letters to Santa",
-          "start": "2026-11-30",
+          "start": "2026-12-01",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -417,7 +537,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-11-30T17:30:00",
+          "start": "2026-12-01T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -472,51 +592,6 @@
           "source": "Holy City Sinner",
           "category": "outdoor_music",
           "score": 0.411,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Merry Movie Night",
-          "start": "2026-11-30T18:00:00",
-          "end": null,
-          "venue": "Commonhouse Aleworks, 4831 O'Hear Ave, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "MERRY MOVIE NIGHTS AT COMMONHOUSE Buddy\u2019s bringing the Christmas cheer, Kevin\u2019s setting the traps, and yes, Die Hard made the cut. Join us on Commonground at Commonhouse Aleworks for five nights of holiday double features under the stars.\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "film_screening",
-          "score": 0.409,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Karaoke",
-          "start": "2026-12-03T18:00:00",
-          "end": null,
-          "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
-          "description": "Karaoke every Thursday from 6-9 p.m.",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "brewery_event",
-          "score": 0.39,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "HALOS Toy Drive",
-          "start": "2026-11-30T15:00:00",
-          "end": null,
-          "venue": null,
-          "neighborhood": null,
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Bring a new toy or gift card to Snafu Brewing between November 16 and December 4 to support the HALOS Holiday Drive! If you donate a gift, you will receive a gift certificate for a pint on your next visit.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "brewery_event",
-          "score": 0.378,
           "tier": "low",
           "recurring": false
         },
@@ -611,28 +686,13 @@
           "recurring": false
         },
         {
-          "title": "Seafood Tower Hour",
-          "start": "2026-11-30T17:00:00",
-          "end": null,
-          "venue": "Hank\u2019s Seafood Restaurant, 10 Hayne Street, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.hanksseafoodrestaurant.com/event/seafood-tower-hour/",
-          "description": "Monday\u2013Wednesday | 5\u20136PM Golden hour just got a glow up. Join us for half price seafood towers and champagne every Monday through Wednesday from 5\u20136PM. Fresh oysters. Chilled lobster. Bubbles flowing. Launching March 2",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "other_drinking",
-          "score": 0.301,
-          "tier": "low",
-          "recurring": true
-        },
-        {
           "title": "South Carolina Ballet Presents: Nutcracker",
-          "start": "2026-11-30T19:00:00",
+          "start": "2026-12-01T19:00:00",
           "end": null,
           "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
           "neighborhood": "Charleston",
           "url": "https://charlestonmusichall.com/classification/sc-ballet/",
-          "description": "South Carolina Ballet Presents: The Nutcracker November 30, 2026 Doors: 6:00 pm | Show: 7:00 pm Buy Tickets",
+          "description": "South Carolina Ballet Presents: The Nutcracker December 1, 2026 Doors: 6:00 pm | Show: 7:00 pm",
           "price": null,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
@@ -778,6 +838,21 @@
           "recurring": true
         },
         {
+          "title": "Weekend Wine-Down",
+          "start": "2026-12-05T10:00:00",
+          "end": null,
+          "venue": "Deep Water Vineyard, 6775 Bears Bluff Rd, Wadmalaw Island, SC",
+          "neighborhood": "Wadmalaw Island",
+          "url": "https://deepwatervineyard.com/wadmalaw-island-deep-water-vineyard-events",
+          "description": "Our weekend wine-downs happen rain or shine every Saturday from 10AM-5PM, all year long. Fun stuff for you to consider when you visit our wine-down: Tastings - Offered every hour on the hour, $15 gets you a tasting of 6 samples of our wine and a souvenir stemless glass Drinks - O\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.63,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
           "title": "Holiday Market",
           "start": "2026-12-05T09:00:00",
           "end": null,
@@ -785,6 +860,21 @@
           "neighborhood": "Charleston",
           "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
           "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.587,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Sea Island Farmers Market",
+          "start": "2026-12-05T09:30:00",
+          "end": null,
+          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.seaislandfarmersmarket.com/",
+          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
           "price": null,
           "source": "Holy City Sinner",
           "category": "farmers_market",
