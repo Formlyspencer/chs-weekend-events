@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-01 10:06 AM EST",
+  "fetched_at": "2026-12-02 09:58 AM EST",
   "counts": {
-    "raw": 169,
-    "scored": 69,
-    "this_weekend": 19,
+    "raw": 173,
+    "scored": 76,
+    "this_weekend": 26,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=69",
+    "input_count=76",
     "pre_dup_group venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00|src=Manual', 'Holiday Market@2026-12-05 09:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00', 'Holiday Market@2026-12-05 09:00:00']",
-    "output_count=69"
+    "output_count=76"
   ],
   "buckets": {
-    "today": "2026-12-01",
+    "today": "2026-12-02",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -21,6 +21,21 @@
         "2026-12-06"
       ],
       "events": [
+        {
+          "title": "Marshgrass Mamas: 9th Annual YuleTide\u00a0Special\u00a0(**matinee kids show **)",
+          "start": "2026-12-05T13:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Marshgrass Mamas 9th Annual YuleTide Special Saturday 12.5.25 Charleston Pour House Deck Stage 2 x shows / 1 day /night Evening Show w/ Big Mitchell 5pm doors 6pm shows 18+ no kids under 13 @ the night shows / 13+ ok with parent or guardian and must have a ticket $20 advance /$23\u2026",
+          "price": 20.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.96,
+          "tier": "high",
+          "recurring": false
+        },
         {
           "title": "Holidays on Hutson: Vendor Market",
           "start": "2026-12-04T17:00:00",
@@ -52,6 +67,36 @@
           "recurring": false
         },
         {
+          "title": "Wine Tasting and Wreath Making",
+          "start": "2026-12-05T12:30:00",
+          "end": null,
+          "venue": "Zero George, 0 George St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/food-bev/the-restaurant-at-zero-george-announces-holiday-events/",
+          "description": "The Restaurant at Zero George has announced its upcoming holiday events, including wreath making, a Champagne dinner experience and a New Year's Eve celebration.\u2026",
+          "price": 250.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "2026 Holiday Swing: Tommy Brown Jr. + The Charleston Jazz Orchestra",
+          "start": "2026-12-05T17:00:00",
+          "end": null,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://charlestonjazz.com/event/2026-holiday-swing-5pm/",
+          "description": "Embrace the festive spirit with the Charleston Jazz Orchestra\u2019s highly anticipated annual extravaganza, Holiday Swing.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
           "title": "Stingrays Home Game (Ugly Sweater Night)",
           "start": "2026-12-04T19:05:00",
           "end": null,
@@ -60,6 +105,21 @@
           "url": "https://holycitysinner.com/sports/south-carolina-stingrays-announces-2026-27-promotional-sched/",
           "description": "UGLY SWEATER NIGHT: Friday, December 4 - 7:05 p.m. $5 Friday presented by Frothy Beard Brewing Company Bundle up in your favorite ugly holiday sweater and join us for a festive night of Stingrays hockey, holiday cheer, and seasonal fun for the whole family.",
           "price": 5.0,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.874,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Republic Winter Masquerade",
+          "start": "2026-12-04T21:00:00",
+          "end": null,
+          "venue": "Republic Garden & Lounge, 462 King Street, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.eventbrite.com/e/republic-winter-masquerade-tickets-2005163433808",
+          "description": "An invitation to an unforgettable evening of masks, mystery, and revelry. Dress in your finest and join us at Republic on December 4 at 9 PM Step into an evening of mystery, elegance, and revelry at Republic's Winter Masquerade.\u2026",
+          "price": 10.0,
           "source": "Holy City Sinner",
           "category": "brewery_event",
           "score": 0.874,
@@ -93,6 +153,21 @@
           "source": "Holy City Sinner",
           "category": "vintage_market",
           "score": 0.782,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "Ice Skating on the Point",
+          "start": "2026-12-05T14:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.78,
           "tier": "medium",
           "recurring": false
         },
@@ -137,6 +212,21 @@
           "price": null,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
+          "score": 0.665,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "Holiday Movie Night",
+          "start": "2026-12-05T17:00:00",
+          "end": null,
+          "venue": "Tanger Outlets Charleston, 4840 Tanger Outlet Blvd, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://holycitysinner.com/entertainment/tanger-outlets-charleston-invites-community-to-join-holiday-/",
+          "description": "Tanger Outlets Charleston invites families to its Holiday Movie Night on Saturday, Dec. 5, from 5\u20137 p.m. at the Play Park between Spirit Christmas and Banana Republic.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "film_screening",
           "score": 0.665,
           "tier": "medium",
           "recurring": false
@@ -247,6 +337,21 @@
           "recurring": false
         },
         {
+          "title": "Gingerbread House Workshop",
+          "start": "2026-12-05T13:00:00",
+          "end": null,
+          "venue": "Snafu Brewing Company, 3280 Industry Drive, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://eventvesta.com/events/171966/t/tickets",
+          "description": "Build and decorate a full sized gingerbread house or mini house while sipping on Snafu's unique sour brews and nibbles from their Snafud truck! Enjoy the endless decorating options, from frosted candy roofs to pretzel picket fences.\u2026",
+          "price": 55.0,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.459,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "moe.phrey's (Ryan Stasik & Scotty Zwang from Umphrey's Mcgee,\u00a0Al Schnier\u00a0+ Nate Wilson from moe.\u00a0+ special guest Kanika Moore)",
           "start": "2026-12-04T20:30:00",
           "end": null,
@@ -282,7 +387,7 @@
           "end": null,
           "venue": "Park Circle Gallery, 4820 Jenkins Ave, North Charleston, SC",
           "neighborhood": "James Island",
-          "url": "https://holycitysinner.com/entertainment/park-circle-gallery-to-exhibit-works-by-carrie-wooden-and-th/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "The City of North Charleston\u2019s Cultural Arts Department is pleased to announce that concurrent exhibitions of analog collages by Carrie Wooden (James Island, SC) and mixed media paintings by Theresa Zingg (Summerville, SC) will be on display at Park Circle Gallery from December 2\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
@@ -324,6 +429,21 @@
           "recurring": false
         },
         {
+          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
+          "start": "2026-12-05T12:00:00",
+          "end": null,
+          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://citygalleryatwaterfrontpark.com/",
+          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Hessam Abrisham (Opening Reception)",
           "start": "2026-12-04T17:00:00",
           "end": null,
@@ -346,6 +466,21 @@
           "neighborhood": "Charleston",
           "url": "https://holycitysinner.com/entertainment/meyer-vogl-gallery-presents-carlos-san-mill%C3%A1n%E2%80%99s-quiet-absenc/",
           "description": "Meyer Vogl Gallery will present Quiet Absence , a solo exhibition by Spanish painter Carlos San Mill\u00e1n, opening Friday, Dec. 4, and remaining on view through the end of the month.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.313,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Hessam Abrisham (Artist Meet-and-Greet)",
+          "start": "2026-12-05T12:00:00",
+          "end": null,
+          "venue": "Modern Masters Fine Art, 30 Vendue Range, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/modern-masters-fine-art-to-host-internationally-acclaimed-ar/",
+          "description": "Modern Masters Fine Art in downtown Charleston will host internationally acclaimed artist Hessam Abrishami for a special two-day exhibition on Friday, Dec. 4, and Saturday, Dec. 5, 2026.\u2026",
           "price": null,
           "source": "Holy City Sinner",
           "category": "art_event",
@@ -522,7 +657,7 @@
         },
         {
           "title": "Letters to Santa",
-          "start": "2026-12-01",
+          "start": "2026-12-02",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -537,7 +672,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-01T17:30:00",
+          "start": "2026-12-02T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -596,19 +731,19 @@
           "recurring": false
         },
         {
-          "title": "HALOS Toy Drive",
-          "start": "2026-12-01T15:00:00",
+          "title": "Karaoke",
+          "start": "2026-12-03T18:00:00",
           "end": null,
-          "venue": null,
-          "neighborhood": null,
+          "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
+          "neighborhood": "North Charleston",
           "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Bring a new toy or gift card to Snafu Brewing between November 16 and December 4 to support the HALOS Holiday Drive! If you donate a gift, you will receive a gift certificate for a pint on your next visit.\u2026",
+          "description": "Karaoke every Thursday from 6-9 p.m.",
           "price": null,
           "source": "Holy City Sinner",
           "category": "brewery_event",
-          "score": 0.378,
+          "score": 0.39,
           "tier": "low",
-          "recurring": false
+          "recurring": true
         },
         {
           "title": "HALOS Toy Drive",
@@ -686,21 +821,6 @@
           "recurring": false
         },
         {
-          "title": "South Carolina Ballet Presents: Nutcracker",
-          "start": "2026-12-01T19:00:00",
-          "end": null,
-          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://charlestonmusichall.com/classification/sc-ballet/",
-          "description": "South Carolina Ballet Presents: The Nutcracker December 1, 2026 Doors: 6:00 pm | Show: 7:00 pm",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.301,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "BEARTOOTH - PURE ECSTASY WORLD TOUR",
           "start": "2026-12-02T18:30:00",
           "end": null,
@@ -716,17 +836,17 @@
           "recurring": false
         },
         {
-          "title": "Bodhi\u00a0Grease",
-          "start": "2026-12-01T18:00:00",
+          "title": "South Carolina Ballet Presents: Nutcracker",
+          "start": "2026-12-02T19:00:00",
           "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "Bodhi Grease * James Rubush x Ben Mossman x Jager Soss* Tuesday December 1st 2027 Charleston Pour House Deck Stage 5pm doors 6pm shows 2 x sets $10",
-          "price": 10.0,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://charlestonmusichall.com/classification/sc-ballet/",
+          "description": "South Carolina Ballet Presents: The Nutcracker December 2, 2026 Doors: 6:00 pm | Show: 7:00 pm",
+          "price": null,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
-          "score": 0.277,
+          "score": 0.301,
           "tier": "low",
           "recurring": false
         },
@@ -761,13 +881,28 @@
           "recurring": false
         },
         {
-          "title": "CIRQUE DREAMS HOLIDAZE",
-          "start": "2026-12-01T19:30:00",
+          "title": "Karaoke Night",
+          "start": "2026-12-02T20:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.236,
+          "tier": "low",
+          "recurring": true
+        },
+        {
+          "title": "A Motown Christmas",
+          "start": "2026-12-02T19:00:00",
           "end": null,
           "venue": "North Charleston Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://holycitysinner.com/entertainment/cirque-dream-holidaze-north-charleston/",
-          "description": "CIRQUE DREAMS HOLIDAZE will captivate audiences in the Lowcountry this holiday season with a breathtaking holiday spectacular for the entire family.\u2026",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "A Motown Christmas Wednesday, December 2 North Charleston Performing Arts Center Your Exclusive Pre-Sale Offer! Wednesday, July 8 at 10:00 AM \u2013 10:00 PM Offer Code: MOTOWN Get Tickets Public On-Sale is Thursday, July 9 at 10 AM.",
           "price": null,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
@@ -808,6 +943,21 @@
           "recurring": true
         },
         {
+          "title": "Saturdays at the Distillery",
+          "start": "2026-12-05T12:00:00",
+          "end": null,
+          "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Saturday's at the Distillery \ufeff Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.743,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
           "title": "Pour House Farmers Market",
           "start": "2026-12-06T11:00:00",
           "end": null,
@@ -834,6 +984,21 @@
           "source": "Manual",
           "category": "farmers_market",
           "score": 0.655,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Folly Beach Farmer's Market",
+          "start": "2026-12-05T12:00:00",
+          "end": null,
+          "venue": "1630 Folly Road, Charleston, SC",
+          "neighborhood": "Folly",
+          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.637,
           "tier": "medium",
           "recurring": true
         },
