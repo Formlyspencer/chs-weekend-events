@@ -1,20 +1,18 @@
 {
-  "fetched_at": "2026-12-05 03:05 PM EST",
+  "fetched_at": "2026-12-05 09:09 PM EST",
   "counts": {
-    "raw": 168,
-    "scored": 74,
+    "raw": 167,
+    "scored": 73,
     "this_weekend": 35,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=74",
-    "pre_dup_group venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00|src=Manual', 'Holiday Market@2026-12-05 09:00:00|src=Holy City Sinner']",
+    "input_count=73",
     "pre_dup_group venue=the refinery date=2026-12-05: ['\"The Chicken Baptizer\" Pre-Order Pi@2026-12-05 11:00:00|src=Holy City Sinner', 'Preston Hall (of The Stews) Live in@2026-12-05 20:00:00|src=Holy City Sinner']",
     "pre_dup_group venue=charleston pour house date=2026-12-05: ['Marshgrass Mamas: 9th Annual YuleTi@2026-12-05 13:00:00|src=Holy City Sinner', 'Marshgrass Mamas: 9th Annual YuleTi@2026-12-05 18:00:00|src=Holy City Sinner', \"moe.phrey's (Ryan Stasik & Scotty Z@2026-12-05 20:30:00|src=Holy City Sinner\"]",
-    "survivor venue=marion square date=2026-12-05: ['Downtown Charleston Farmers Market@2026-12-05 08:00:00', 'Holiday Market@2026-12-05 09:00:00']",
     "survivor venue=the refinery date=2026-12-05: ['\"The Chicken Baptizer\" Pre-Order Pi@2026-12-05 11:00:00', 'Preston Hall (of The Stews) Live in@2026-12-05 20:00:00']",
     "survivor venue=charleston pour house date=2026-12-05: ['Marshgrass Mamas: 9th Annual YuleTi@2026-12-05 13:00:00', 'Marshgrass Mamas: 9th Annual YuleTi@2026-12-05 18:00:00', \"moe.phrey's (Ryan Stasik & Scotty Z@2026-12-05 20:30:00\"]",
-    "output_count=74"
+    "output_count=73"
   ],
   "buckets": {
     "today": "2026-12-05",
@@ -641,21 +639,6 @@
           "score": 0.313,
           "tier": "low",
           "recurring": false
-        },
-        {
-          "title": "Holiday Market",
-          "start": "2026-12-06T09:00:00",
-          "end": null,
-          "venue": "Marion Square",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
-          "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "farmers_market",
-          "score": 0.587,
-          "tier": "medium",
-          "recurring": true
         }
       ],
       "weekdays": [],
@@ -687,6 +670,21 @@
           "source": "Holy City Sinner",
           "category": "farmers_market",
           "score": 0.96,
+          "tier": "high",
+          "recurring": true
+        },
+        {
+          "title": "Charleston Farmers Market",
+          "start": "2026-12-05T09:00:00",
+          "end": null,
+          "venue": "Marion Square",
+          "neighborhood": "Charleston",
+          "url": "https://charlestonfarmersmarket.com/",
+          "description": "MARION SQUARE 329 Meeting Street, Charleston, SC 29403 Saturdays, 8:00 AM \u2013 2:00 PM April 4 \u2013 November 21, 2026 *CLOSED: July 4th & November 28th Additional Markets: (9:00 AM \u2013 3:00 PM) Sunday, May 31st Saturdays & Sundays, Dec.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.92,
           "tier": "high",
           "recurring": true
         },
@@ -736,27 +734,12 @@
           "recurring": true
         },
         {
-          "title": "Downtown Charleston Farmers Market",
-          "start": "2026-12-05T08:00:00",
-          "end": null,
-          "venue": "Marion Square, 329 Meeting St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Charleston-Farmers-Market-37",
-          "description": "Charleston's flagship downtown farmers market at Marion Square. Local produce, prepared foods, makers, and live music. Saturdays April through November.",
-          "price": 0.0,
-          "source": "Manual",
-          "category": "farmers_market",
-          "score": 0.655,
-          "tier": "medium",
-          "recurring": true
-        },
-        {
           "title": "Folly Beach Farmer's Market",
           "start": "2026-12-05T12:00:00",
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
@@ -781,13 +764,13 @@
           "recurring": true
         },
         {
-          "title": "Holiday Market",
-          "start": "2026-12-05T09:00:00",
+          "title": "Sea Island Farmers Market",
+          "start": "2026-12-05T09:30:00",
           "end": null,
-          "venue": "Marion Square",
+          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
           "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
-          "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
+          "url": "https://www.seaislandfarmersmarket.com/",
+          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
           "price": null,
           "source": "Holy City Sinner",
           "category": "farmers_market",
@@ -796,13 +779,13 @@
           "recurring": true
         },
         {
-          "title": "Sea Island Farmers Market",
-          "start": "2026-12-05T09:30:00",
+          "title": "Holiday Market",
+          "start": "2026-12-06T09:00:00",
           "end": null,
-          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
+          "venue": "Marion Square",
           "neighborhood": "Charleston",
-          "url": "https://www.seaislandfarmersmarket.com/",
-          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
+          "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
+          "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
           "price": null,
           "source": "Holy City Sinner",
           "category": "farmers_market",
