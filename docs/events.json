@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-06 03:05 PM EST",
+  "fetched_at": "2026-12-06 09:20 PM EST",
   "counts": {
     "raw": 162,
-    "scored": 63,
+    "scored": 64,
     "this_weekend": 16,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=63",
-    "output_count=63"
+    "input_count=64",
+    "output_count=64"
   ],
   "buckets": {
     "today": "2026-12-06",
@@ -453,6 +453,21 @@
           "score": 0.55,
           "tier": "medium",
           "recurring": true
+        },
+        {
+          "title": "Holiday Movie Night",
+          "start": "2026-12-09T18:00:00",
+          "end": null,
+          "venue": "American Theater, 446 King St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/king-street-business-improvement-district-announces-2026-hol/",
+          "description": "Holiday Movie Nights at the American Theater Following the kickoff screening on Dec. 2, the American Theater will host additional family-friendly holiday movie screenings on Dec. 9 and 16.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "film_screening",
+          "score": 0.506,
+          "tier": "low",
+          "recurring": false
         },
         {
           "title": "Letters to Santa",
