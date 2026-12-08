@@ -1,17 +1,19 @@
 {
-  "fetched_at": "2026-12-07 11:05 PM EST",
+  "fetched_at": "2026-12-08 12:53 PM EST",
   "counts": {
-    "raw": 165,
-    "scored": 53,
-    "this_weekend": 9,
+    "raw": 167,
+    "scored": 54,
+    "this_weekend": 11,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=53",
-    "output_count=53"
+    "input_count=54",
+    "pre_dup_group venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00|src=Manual', 'Holiday Market@2026-12-12 09:00:00|src=Holy City Sinner']",
+    "survivor venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00', 'Holiday Market@2026-12-12 09:00:00']",
+    "output_count=54"
   ],
   "buckets": {
-    "today": "2026-12-07",
+    "today": "2026-12-08",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -110,6 +112,36 @@
           "recurring": false
         },
         {
+          "title": "Rock The 90s: The Official 90\u2019s Rock Tribute on the inside stage",
+          "start": "2026-12-11T21:30:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "$15 ADV / $20 DOS December 11, 2026 Doors at 9:00 pm. Show at 9:30 pm. 21 Up https://www.rockthe90s.com/ Rock the 90s is the ultimate time machine for fans of \u201890s rock and pop culture! Celebrating 11 years of electrifying live performances, the band brings the spirit of the \u201890s\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Junie B. in Jingle Bells, Batman Smells!",
+          "start": "2026-12-12T11:00:00",
+          "end": null,
+          "venue": "Encore Music Hall at FAME Performing Arts, 757 Long Point Road, Suite D, Mount Pleasant, SC",
+          "neighborhood": "Mount Pleasant",
+          "url": "https://holycitysinner.com/entertainment/wonderstage-bringing-junie-b-in-jingle-bells-batman-smells-t/",
+          "description": "WonderStage, the professional children's theater company of FAME Performing Arts, is bringing the magic of live theater to young audiences and families across the Charleston Lowcountry with its upcoming production of Junie B.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.464,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "A Beautiful Noise",
           "start": "2026-12-11T19:30:00",
           "end": null,
@@ -124,6 +156,38 @@
           "tier": "low",
           "recurring": false
         },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2026-12-12T10:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "\"Quiet Absence\"",
+          "start": "2026-12-12T10:00:00",
+          "end": null,
+          "venue": "Meyer Vogl Gallery, 122 Meeting St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/meyer-vogl-gallery-presents-carlos-san-mill%C3%A1n%E2%80%99s-quiet-absenc/",
+          "description": "Meyer Vogl Gallery will present Quiet Absence , a solo exhibition by Spanish painter Carlos San Mill\u00e1n, opening Friday, Dec. 4, and remaining on view through the end of the month.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.313,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
+      "overflow": [
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-11T10:00:00",
@@ -153,9 +217,7 @@
           "score": 0.297,
           "tier": "low",
           "recurring": false
-        }
-      ],
-      "overflow": [
+        },
         {
           "title": "\"Quiet Absence\"",
           "start": "2026-12-11T10:00:00",
@@ -168,6 +230,21 @@
           "source": "Holy City Sinner",
           "category": "art_event",
           "score": 0.266,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Indigo T-Shirt Dying Workshop",
+          "start": "2026-12-12T11:00:00",
+          "end": null,
+          "venue": "Redux Contemporary Art Center, 1056 King Street, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://redux.givecloud.co/product/11000-121226/indigo-t-shirt-dying-workshop-saturday-dec-12-2026-1100-130-pm",
+          "description": "Date: Saturday, Dec 12, 2026 Time: 11:00 - 1:30 PM Instructor: Julia Vanderpool $75 ($60 w/ Membership) Age: 13+ (Anyone under 18 must be accompanied by a Guardian) Skill Level: Beginner Friendly About This Workshop: Join fiber artist Julia Vanderpool for a hands-on Indigo Dyeing\u2026",
+          "price": 75.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.193,
           "tier": "low",
           "recurring": false
         }
@@ -295,7 +372,7 @@
         },
         {
           "title": "Letters to Santa",
-          "start": "2026-12-07",
+          "start": "2026-12-08",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -310,7 +387,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-07T17:30:00",
+          "start": "2026-12-08T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -369,36 +446,6 @@
           "recurring": false
         },
         {
-          "title": "Merry Movie Night",
-          "start": "2026-12-07T18:00:00",
-          "end": null,
-          "venue": "Commonhouse Aleworks, 4831 O'Hear Ave, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "MERRY MOVIE NIGHTS AT COMMONHOUSE Buddy\u2019s bringing the Christmas cheer, Kevin\u2019s setting the traps, and yes, Die Hard made the cut. Join us on Commonground at Commonhouse Aleworks for five nights of holiday double features under the stars.\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "film_screening",
-          "score": 0.409,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Yuletide Madrigal Feast",
-          "start": "2026-12-07T19:00:00",
-          "end": null,
-          "venue": "Circular Congregational Church, 150 Meeting St., Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "The internationally renowned Taylor Festival Choir presents TWO exciting Christmas events this season. Celtic and Classical Christmas, Dec. 6, 3pm, Circular Congregational Church AND Yuletide Madrigal Feast, Dec. 7, 7pm, Lance Hall at Circular Congregational Church On Dec.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_festival",
-          "score": 0.387,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "SOUL NITE: Live Music at The Burgundy Lounge",
           "start": "2026-12-09T21:00:00",
           "end": null,
@@ -425,36 +472,6 @@
           "source": "Holy City Sinner",
           "category": "outdoor_music",
           "score": 0.308,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Seafood Tower Hour",
-          "start": "2026-12-07T17:00:00",
-          "end": null,
-          "venue": "Hank\u2019s Seafood Restaurant, 10 Hayne Street, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.hanksseafoodrestaurant.com/event/seafood-tower-hour/",
-          "description": "Monday\u2013Wednesday | 5\u20136PM Golden hour just got a glow up. Join us for half price seafood towers and champagne every Monday through Wednesday from 5\u20136PM. Fresh oysters. Chilled lobster. Bubbles flowing. Launching March 2",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "other_drinking",
-          "score": 0.301,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "A Charlie Brown Christmas",
-          "start": "2026-12-07T21:00:00",
-          "end": null,
-          "venue": "Music Farm, 32 Ann St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://musicfarm.com/event/a-charlie-brown-christmas/",
-          "description": "Jeffrey B\u00fctzer trio performs Vince Guaraldi's A Charlie Brown Christmas with special guest The Home Alones \u201cIsn\u2019t there anyone who knows what Christmas is all about?!\u201d Charlie Brown exclaims in A Charlie Brown Christmas.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.301,
           "tier": "low",
           "recurring": false
         },
@@ -551,6 +568,21 @@
           "recurring": true
         },
         {
+          "title": "Letters to Santa",
+          "start": "2026-12-12",
+          "end": null,
+          "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
+          "neighborhood": "Kiawah",
+          "url": "https://holycitysinner.com/entertainment/santa-a-holiday-market-and-movies-on-the-green-freshfields-v/",
+          "description": "Freshfields Village announced a lineup of free holiday events for families, neighbors and visitors. Beginning with a Thanksgiving week farmers market and continuing through December 18, The Village Green will be filled with live music, Santa and the traditions that make the seaso\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.9,
+          "tier": "high",
+          "recurring": true
+        },
+        {
           "title": "Pour House Farmers Market",
           "start": "2026-12-13T11:00:00",
           "end": null,
@@ -577,6 +609,51 @@
           "source": "Manual",
           "category": "farmers_market",
           "score": 0.655,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Weekend Wine-Down",
+          "start": "2026-12-12T10:00:00",
+          "end": null,
+          "venue": "Deep Water Vineyard, 6775 Bears Bluff Rd, Wadmalaw Island, SC",
+          "neighborhood": "Wadmalaw Island",
+          "url": "https://deepwatervineyard.com/wadmalaw-island-deep-water-vineyard-events",
+          "description": "Our weekend wine-downs happen rain or shine every Saturday from 10AM-5PM, all year long. Fun stuff for you to consider when you visit our wine-down: Tastings - Offered every hour on the hour, $15 gets you a tasting of 6 samples of our wine and a souvenir stemless glass Drinks - O\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.63,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Holiday Market",
+          "start": "2026-12-12T09:00:00",
+          "end": null,
+          "venue": "Marion Square",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
+          "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.587,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Sea Island Farmers Market",
+          "start": "2026-12-12T09:30:00",
+          "end": null,
+          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.seaislandfarmersmarket.com/",
+          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.587,
           "tier": "medium",
           "recurring": true
         },
