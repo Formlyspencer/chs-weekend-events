@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-08 10:28 PM EST",
+  "fetched_at": "2026-12-09 03:15 PM EST",
   "counts": {
-    "raw": 167,
-    "scored": 54,
-    "this_weekend": 11,
+    "raw": 168,
+    "scored": 59,
+    "this_weekend": 19,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=54",
+    "input_count=59",
     "pre_dup_group venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00|src=Manual', 'Holiday Market@2026-12-12 09:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00', 'Holiday Market@2026-12-12 09:00:00']",
-    "output_count=54"
+    "output_count=59"
   ],
   "buckets": {
-    "today": "2026-12-08",
+    "today": "2026-12-09",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -32,6 +32,36 @@
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "maker_market",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Tea with Santa",
+          "start": "2026-12-12T11:00:00",
+          "end": null,
+          "venue": "Hotel Bennett, 404 King St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.hotelbennett.com/activities/event-calendar/tea-with-santa-november-28-first-seating?_gl=1*w4cd0l*_up*MQ..*_ga*NjU3MDM4NTY0LjE3OTE4MjgxNTk.*_ga_8B1ECGZCER*czE3OTE4MjgxNTgkbzEkZzEkdDE3OTE4Mjg3NzkkajYwJGwwJGgw",
+          "description": "Tea with Santa - Tea with Santa is a beloved annual event taking place in Camellias that features an array of decadent holiday-inspired treats and a visit from Santa! Guests also enjoy festive teas or optional Champagne upgrades for grown-ups.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Jim\u2019s Barrel Proof Bourbon: 80th Birthday Edition Release",
+          "start": "2026-12-12T12:00:00",
+          "end": null,
+          "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Jim\u2019s Barrel Proof Bourbon: 80th Birthday Edition Release! Bottle Signing: Saturday, December 12 | 12 to 2 PM Save the dates for the highly anticipated release of Jim\u2019s Birthday Barrel Proof Bourbon , a special annual release crafted in honor of co-owner Jim Irvin\u2019s 80th birthday\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
           "score": 0.92,
           "tier": "high",
           "recurring": false
@@ -64,6 +94,36 @@
           "category": "outdoor_festival",
           "score": 0.864,
           "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Holiday Hootenanny Vendor Market & Block Party",
+          "start": "2026-12-12T12:00:00",
+          "end": null,
+          "venue": "Commonhouse Aleworks, 4831 O'Hear Ave, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://holycitysinner.com/entertainment/commonhouse-aleworks-to-host-holiday-hootenanny-block-party/",
+          "description": "Join Us for a Holiday Hootenanny Block Party at Commonhouse Aleworks on Saturday, December 12th from 12pm to 6pm. Free to attend and fun for all ages.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "maker_market",
+          "score": 0.83,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Ice Skating on the Point",
+          "start": "2026-12-12T14:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.78,
+          "tier": "medium",
           "recurring": false
         },
         {
@@ -112,6 +172,36 @@
           "recurring": false
         },
         {
+          "title": "Slow Food Risotto Cooking Demo + Wine Tasting",
+          "start": "2026-12-12T12:00:00",
+          "end": null,
+          "venue": "Stems & Skins, 1070 East Montague Avenue, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.eventbrite.com/e/slow-food-risotto-cooking-demo-wine-tasting-tickets-2005320990063",
+          "description": "Join Slow Food Charleston for a midday cooking demonstration and wine tasting that transports you to Piedmont, Italy.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.547,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Charleston Christmas Special",
+          "start": "2026-12-12T14:00:00",
+          "end": null,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://bradandjennifermoranz.com/tickets",
+          "description": "The Charleston Christmas Special returns to the Charleston Music Hall in December for its 31st season. Featuring some of the country\u2019s most talented singers, dancers, and musicians, this show is guaranteed to get you into the holiday spirit.",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.547,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Rock The 90s: The Official 90\u2019s Rock Tribute on the inside stage",
           "start": "2026-12-11T21:30:00",
           "end": null,
@@ -123,6 +213,21 @@
           "source": "Holy City Sinner",
           "category": "outdoor_music",
           "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "The Poho Pop Up Market",
+          "start": "2026-12-12T11:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "The Poho Pop Up Market Saturday 9.19.26 11.14.26 and 12.12.26 Charleston Pour House Back Lot 11am-4pm (Free) The Poho Night Market Sat. 10.17.26 5-9pm (Free)",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.479,
           "tier": "low",
           "recurring": false
         },
@@ -157,6 +262,21 @@
           "recurring": false
         },
         {
+          "title": "A Beautiful Noise",
+          "start": "2026-12-12T14:00:00",
+          "end": null,
+          "venue": "North Charleston Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://holycitysinner.com/entertainment/best-of-broadway-unveils-2026%E2%80%932027-season-lineup/",
+          "description": "A BEAUTIFUL NOISE December 8 \u2013 13, 2026 Created in collaboration with Neil Diamond himself, A BEAUTIFUL NOISE is the uplifting true story of how a kid from Brooklyn became a chart-busting, show-stopping American rock icon.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.411,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-12T10:00:00",
           "end": null,
@@ -172,6 +292,23 @@
           "recurring": false
         },
         {
+          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
+          "start": "2026-12-12T12:00:00",
+          "end": null,
+          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://citygalleryatwaterfrontpark.com/",
+          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
+      "overflow": [
+        {
           "title": "\"Quiet Absence\"",
           "start": "2026-12-12T10:00:00",
           "end": null,
@@ -185,9 +322,7 @@
           "score": 0.313,
           "tier": "low",
           "recurring": false
-        }
-      ],
-      "overflow": [
+        },
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-11T10:00:00",
@@ -372,7 +507,7 @@
         },
         {
           "title": "Letters to Santa",
-          "start": "2026-12-08",
+          "start": "2026-12-09",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -387,7 +522,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-08T17:30:00",
+          "start": "2026-12-09T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -421,7 +556,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://fireflydistillery.com/events/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Music Bingo| Thursday, December 10th \ufeff Get ready for an exciting night of fun, music, and cocktails at our Music Bingo Night! This unique twist on \u201cName That Tune\u201d meets \u201cBingo\u201d as you listen to hit songs, identify them, and mark them off your Bingo card for a chance to win amazi\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -476,21 +611,6 @@
           "recurring": false
         },
         {
-          "title": "Kanika\u00a0Moore\u00a0& The\u00a0Brown Eyed Bois",
-          "start": "2026-12-08T18:00:00",
-          "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "Kanika Moore & The Brown Eyed Bois > featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Corey Stephens (Motown Throwdown, Broken Speakers, Josh Roberts and the Hinges) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut? , Little Bird ) Charleston Pou\u2026",
-          "price": 10.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.277,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-10T10:00:00",
           "end": null,
@@ -522,7 +642,7 @@
         },
         {
           "title": "A Beautiful Noise",
-          "start": "2026-12-08T19:30:00",
+          "start": "2026-12-09T19:30:00",
           "end": null,
           "venue": "North Charleston Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC",
           "neighborhood": "North Charleston",
@@ -609,6 +729,21 @@
           "source": "Manual",
           "category": "farmers_market",
           "score": 0.655,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Folly Beach Farmer's Market",
+          "start": "2026-12-12T12:00:00",
+          "end": null,
+          "venue": "1630 Folly Road, Charleston, SC",
+          "neighborhood": "Folly",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.637,
           "tier": "medium",
           "recurring": true
         },
