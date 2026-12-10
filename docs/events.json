@@ -1,19 +1,21 @@
 {
-  "fetched_at": "2026-12-09 03:15 PM EST",
+  "fetched_at": "2026-12-10 04:16 AM EST",
   "counts": {
-    "raw": 168,
-    "scored": 59,
-    "this_weekend": 19,
+    "raw": 163,
+    "scored": 60,
+    "this_weekend": 25,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=59",
+    "input_count=60",
     "pre_dup_group venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00|src=Manual', 'Holiday Market@2026-12-12 09:00:00|src=Holy City Sinner']",
+    "pre_dup_group venue=charleston pour house date=2026-12-12: ['The Poho Pop Up Market@2026-12-12 11:00:00|src=Holy City Sinner', 'The First Waltz: A Benefit for Rock@2026-12-12 17:00:00|src=Holy City Sinner', 'The Funky Jingle Ball VIII\\xa0hosted b@2026-12-12 21:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-12: ['Downtown Charleston Farmers Market@2026-12-12 08:00:00', 'Holiday Market@2026-12-12 09:00:00']",
-    "output_count=59"
+    "survivor venue=charleston pour house date=2026-12-12: ['The Poho Pop Up Market@2026-12-12 11:00:00', 'The First Waltz: A Benefit for Rock@2026-12-12 17:00:00', 'The Funky Jingle Ball VIII\\xa0hosted b@2026-12-12 21:00:00']",
+    "output_count=60"
   ],
   "buckets": {
-    "today": "2026-12-09",
+    "today": "2026-12-10",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -67,6 +69,21 @@
           "recurring": false
         },
         {
+          "title": "Holidays on Hutson: Vendor Market",
+          "start": "2026-12-12T17:00:00",
+          "end": null,
+          "venue": "Hutson Alley",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/holidays-on-hutson-returns-to-downtown-charleston-with-night/",
+          "description": "Holy City Hospitality has announced the return of its fourth annual Holidays on Hutson celebration, taking place Thursday, Dec. 3, through Tuesday, Dec. 22, in historic Hutson Alley off John Street in downtown Charleston.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "maker_market",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
           "title": "Stingrays Home Game (Sing for Santa)",
           "start": "2026-12-11T19:05:00",
           "end": null,
@@ -84,6 +101,21 @@
         {
           "title": "Holiday Festival of Lights",
           "start": "2026-12-11T17:30:00",
+          "end": null,
+          "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
+          "neighborhood": "James Island",
+          "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
+          "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026.\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_festival",
+          "score": 0.864,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Holiday Festival of Lights",
+          "start": "2026-12-12T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -142,6 +174,21 @@
           "recurring": false
         },
         {
+          "title": "Holy City Christmas 2026",
+          "start": "2026-12-12T18:00:00",
+          "end": null,
+          "venue": "Holy City Brewing, 1021 Aragon Ave, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://eventvesta.com/events/172853/t/tickets",
+          "description": "Create a new family tradition this holiday season at Holy City Christmas \u2014 presented by Southern Screams at Holy City Brewing. Step inside Santa's workshop for a magical, immersive walkthrough the whole family will love. Meet beloved characters including elves, Mrs.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.743,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
           "title": "Ice Skating on the Point",
           "start": "2026-12-11T16:00:00",
           "end": null,
@@ -153,6 +200,21 @@
           "source": "Holy City Sinner",
           "category": "holiday_event",
           "score": 0.663,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "Rockin' Around The Refinery",
+          "start": "2026-12-12T17:00:00",
+          "end": null,
+          "venue": "The Refinery, 1640 Meeting Street Rd., Charleston, S",
+          "neighborhood": "Charleston",
+          "url": "https://www.therefinerychs.com/events/rockin-around-the-refinery-1",
+          "description": "Join us Saturday, December 12th, for a little Christmas magic at The Refinery! South Carolina\u2019s own Freddie McClendon is taking the stage in Limbo for a FREE holiday concert.",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.612,
           "tier": "medium",
           "recurring": false
         },
@@ -217,17 +279,47 @@
           "recurring": false
         },
         {
-          "title": "The Poho Pop Up Market",
-          "start": "2026-12-12T11:00:00",
+          "title": "The First Waltz: A Benefit for Rock n Roll Rescue",
+          "start": "2026-12-12T17:00:00",
           "end": null,
           "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
           "neighborhood": "James Island",
           "url": "https://charlestonpourhouse.com/",
-          "description": "The Poho Pop Up Market Saturday 9.19.26 11.14.26 and 12.12.26 Charleston Pour House Back Lot 11am-4pm (Free) The Poho Night Market Sat. 10.17.26 5-9pm (Free)",
-          "price": 0.0,
+          "description": "The First Waltz A Benefit for Rock n Roll Rescue Sat. 12.12.26 Charleston Pour House Deck Stage 4pm doors /5pm show $20 advance / dos",
+          "price": 20.0,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
-          "score": 0.479,
+          "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "The Funky Jingle Ball VIII\u00a0hosted by Campbell Brown and Slim Soul",
+          "start": "2026-12-12T21:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "The Funky Jingle Ball VIII hosted by Campbell Brown and Slim Soul featuring: Corey Stephens Sean Bing Noah Jones Whitt Algar Charlie Kendall Kaitlin Casteel Krystal Halvorson The TBA Horns and more guests\u2026 Saturday 12.12.26 Charleston Pour House Main Stage 8pm doors 9pm show $15\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Tomorrow\u2019s Problem + Fudge: Winter Tour 2026",
+          "start": "2026-12-12T21:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "$15 ADV / $20 DOS December 12, 2026 Doors at 9:00 pm 21+ THIS SHOW IS ON THE INSIDE STAGE ABOUT TOMORROW\u2019S PROBLEM: Tomorrow\u2019s Problem is an energetic and upbeat band from Columbia, South Carolina.\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.504,
           "tier": "low",
           "recurring": false
         },
@@ -309,6 +401,21 @@
       ],
       "overflow": [
         {
+          "title": "The Poho Pop Up Market",
+          "start": "2026-12-12T11:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "The Poho Pop Up Market Saturday 9.19.26 11.14.26 and 12.12.26 Charleston Pour House Back Lot 11am-4pm (Free) The Poho Night Market Sat. 10.17.26 5-9pm (Free)",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.479,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "\"Quiet Absence\"",
           "start": "2026-12-12T10:00:00",
           "end": null,
@@ -382,6 +489,36 @@
           "score": 0.193,
           "tier": "low",
           "recurring": false
+        },
+        {
+          "title": "Letters to Santa",
+          "start": "2026-12-13",
+          "end": null,
+          "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
+          "neighborhood": "Kiawah",
+          "url": "https://holycitysinner.com/entertainment/santa-a-holiday-market-and-movies-on-the-green-freshfields-v/",
+          "description": "Freshfields Village announced a lineup of free holiday events for families, neighbors and visitors. Beginning with a Thanksgiving week farmers market and continuing through December 18, The Village Green will be filled with live music, Santa and the traditions that make the seaso\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.9,
+          "tier": "high",
+          "recurring": true
+        },
+        {
+          "title": "Holiday Market",
+          "start": "2026-12-13T09:00:00",
+          "end": null,
+          "venue": "Marion Square",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/city-of-charleston-to-host-holiday-markets-showcasing-local-/",
+          "description": "The Charleston Farmers Market's Holiday Markets will return to Marion Square on Dec. 5, 6, 12, 13 and 19, from 9 a.m. to 3 p.m. each day. Local farmers and growers will offer fresh seasonal produce alongside holiday decorations and gifts.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.587,
+          "tier": "medium",
+          "recurring": true
         }
       ],
       "weekdays": [
@@ -476,66 +613,6 @@
           "recurring": false
         },
         {
-          "title": "Live Music",
-          "start": "2026-12-09T18:00:00",
-          "end": null,
-          "venue": "The Washout, 41 Center St, Folly Beach, SC",
-          "neighborhood": "Folly Beach",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.55,
-          "tier": "medium",
-          "recurring": true
-        },
-        {
-          "title": "Holiday Movie Night",
-          "start": "2026-12-09T18:00:00",
-          "end": null,
-          "venue": "American Theater, 446 King St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/king-street-business-improvement-district-announces-2026-hol/",
-          "description": "Holiday Movie Nights at the American Theater Following the kickoff screening on Dec. 2, the American Theater will host additional family-friendly holiday movie screenings on Dec. 9 and 16.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "film_screening",
-          "score": 0.506,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Letters to Santa",
-          "start": "2026-12-09",
-          "end": null,
-          "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
-          "neighborhood": "Kiawah",
-          "url": "https://holycitysinner.com/entertainment/santa-a-holiday-market-and-movies-on-the-green-freshfields-v/",
-          "description": "Freshfields Village announced a lineup of free holiday events for families, neighbors and visitors. Beginning with a Thanksgiving week farmers market and continuing through December 18, The Village Green will be filled with live music, Santa and the traditions that make the seaso\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "farmers_market",
-          "score": 0.495,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "Holiday Festival of Lights",
-          "start": "2026-12-09T17:30:00",
-          "end": null,
-          "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
-          "neighborhood": "James Island",
-          "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
-          "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026.\u2026",
-          "price": 15.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_festival",
-          "score": 0.475,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "City Lights Nights",
           "start": "2026-12-10T17:00:00",
           "end": null,
@@ -581,21 +658,6 @@
           "recurring": false
         },
         {
-          "title": "SOUL NITE: Live Music at The Burgundy Lounge",
-          "start": "2026-12-09T21:00:00",
-          "end": null,
-          "venue": "Starlight Motor Inn, 3245 Rivers Ave., North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Live music every Wednesday night-- Never a Cover, Always a Vibe The Burgundy Lounge presents Soul Nite featuring some of Charleston's best musical acts, like Bill Wilson & The Ingredients, Jeff Caldwell, Kanika Moore and more.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.323,
-          "tier": "low",
-          "recurring": true
-        },
-        {
           "title": "A Beautiful Noise",
           "start": "2026-12-10T19:30:00",
           "end": null,
@@ -639,39 +701,24 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
-        },
-        {
-          "title": "A Beautiful Noise",
-          "start": "2026-12-09T19:30:00",
-          "end": null,
-          "venue": "North Charleston Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://holycitysinner.com/entertainment/best-of-broadway-unveils-2026%E2%80%932027-season-lineup/",
-          "description": "A BEAUTIFUL NOISE December 8 \u2013 13, 2026 Created in collaboration with Neil Diamond himself, A BEAUTIFUL NOISE is the uplifting true story of how a kid from Brooklyn became a chart-busting, show-stopping American rock icon.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.226,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Sparkling Wine & Oyster Class",
-          "start": "2026-12-09T14:00:00",
-          "end": null,
-          "venue": "Philosophers & Fools, 50 Bogard St., Suite A, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/food-bev/philosophers-and-fools-hosts-sparkling-wine-oyster-class-wit/",
-          "description": "Philosophers & Fools will host a Sparkling Wine & Oyster Class with Certified Sommelier Sarah O\u2019Kelley and Certified Oyster Specialist Isabella MacBeth on Wednesday, December 9, from 6:30 to 8 p.m. at the bookstore bar, 50 Bogard St.\u2026",
-          "price": 95.0,
-          "source": "Holy City Sinner",
-          "category": "other_drinking",
-          "score": 0.213,
-          "tier": "low",
-          "recurring": false
         }
       ],
       "recurring": [
+        {
+          "title": "Live Music",
+          "start": "2026-12-12T20:00:00",
+          "end": null,
+          "venue": "The Washout, 41 Center St, Folly Beach, SC",
+          "neighborhood": "Folly Beach",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 1.0,
+          "tier": "high",
+          "recurring": true
+        },
         {
           "title": "Letters to Santa",
           "start": "2026-12-11",
@@ -688,8 +735,8 @@
           "recurring": true
         },
         {
-          "title": "Letters to Santa",
-          "start": "2026-12-12",
+          "title": "Holiday Movies on The Green: The Grinch",
+          "start": "2026-12-12T18:00:00",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -738,7 +785,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.instagram.com/follybeachfarmersmarket/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
