@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-16 11:53 AM EST",
+  "fetched_at": "2026-12-16 06:52 PM EST",
   "counts": {
     "raw": 168,
-    "scored": 59,
+    "scored": 58,
     "this_weekend": 17,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=59",
+    "input_count=58",
     "pre_dup_group venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00|src=Manual', 'Holiday Market@2026-12-19 09:00:00|src=Holy City Sinner']",
     "pre_dup_group venue=redux contemporary art center date=2026-12-16: ['Holiday Block Printing Card Class@2026-12-16 17:45:00|src=Holy City Sinner', \"Sip n' Paint@2026-12-16 18:00:00|src=Holy City Sinner\"]",
     "survivor venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00', 'Holiday Market@2026-12-19 09:00:00']",
     "survivor venue=redux contemporary art center date=2026-12-16: ['Holiday Block Printing Card Class@2026-12-16 17:45:00', \"Sip n' Paint@2026-12-16 18:00:00\"]",
-    "output_count=59"
+    "output_count=58"
   ],
   "buckets": {
     "today": "2026-12-16",
@@ -29,7 +29,7 @@
           "end": null,
           "venue": "Hutson Alley",
           "neighborhood": "Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://holycitysinner.com/entertainment/holidays-on-hutson-returns-to-downtown-charleston-with-night/",
           "description": "Holy City Hospitality has announced the return of its fourth annual Holidays on Hutson celebration, taking place Thursday, Dec. 3, through Tuesday, Dec. 22, in historic Hutson Alley off John Street in downtown Charleston.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
@@ -348,7 +348,7 @@
           "end": null,
           "venue": "Hutson Alley",
           "neighborhood": "Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://holycitysinner.com/entertainment/holidays-on-hutson-returns-to-downtown-charleston-with-night/",
           "description": "Holy City Hospitality has announced the return of its fourth annual Holidays on Hutson celebration, taking place Thursday, Dec. 3, through Tuesday, Dec. 22, in historic Hutson Alley off John Street in downtown Charleston.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
@@ -521,21 +521,6 @@
           "score": 0.411,
           "tier": "low",
           "recurring": false
-        },
-        {
-          "title": "Karaoke",
-          "start": "2026-12-17T18:00:00",
-          "end": null,
-          "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
-          "description": "Karaoke every Thursday from 6-9 p.m.",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "brewery_event",
-          "score": 0.39,
-          "tier": "low",
-          "recurring": true
         },
         {
           "title": "Step Dog",
