@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-15 06:53 AM EST",
+  "fetched_at": "2026-12-16 12:43 AM EST",
   "counts": {
     "raw": 179,
-    "scored": 60,
-    "this_weekend": 15,
+    "scored": 59,
+    "this_weekend": 17,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=60",
+    "input_count=59",
     "pre_dup_group venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00|src=Manual', 'Holiday Market@2026-12-19 09:00:00|src=Holy City Sinner']",
     "pre_dup_group venue=redux contemporary art center date=2026-12-16: ['Holiday Block Printing Card Class@2026-12-16 17:45:00|src=Holy City Sinner', \"Sip n' Paint@2026-12-16 18:00:00|src=Holy City Sinner\"]",
     "survivor venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00', 'Holiday Market@2026-12-19 09:00:00']",
     "survivor venue=redux contemporary art center date=2026-12-16: ['Holiday Block Printing Card Class@2026-12-16 17:45:00', \"Sip n' Paint@2026-12-16 18:00:00\"]",
-    "output_count=60"
+    "output_count=59"
   ],
   "buckets": {
-    "today": "2026-12-15",
+    "today": "2026-12-16",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -81,6 +81,21 @@
           "category": "outdoor_festival",
           "score": 0.864,
           "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Ice Skating on the Point",
+          "start": "2026-12-19T14:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.78,
+          "tier": "medium",
           "recurring": false
         },
         {
@@ -159,6 +174,21 @@
           "recurring": false
         },
         {
+          "title": "Charleston Christmas Special",
+          "start": "2026-12-19T14:00:00",
+          "end": null,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://bradandjennifermoranz.com/tickets",
+          "description": "The Charleston Christmas Special returns to the Charleston Music Hall in December for its 31st season. Featuring some of the country\u2019s most talented singers, dancers, and musicians, this show is guaranteed to get you into the holiday spirit.",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.547,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Coyote Rodeo",
           "start": "2026-12-18T18:00:00",
           "end": null,
@@ -174,17 +204,17 @@
           "recurring": false
         },
         {
-          "title": "Macelyn Batten on the inside stage",
-          "start": "2026-12-18T21:00:00",
+          "title": "Heal\u00a0with\u00a0Hearts\u00a0Kids\u00a0drum\u00a0circle",
+          "start": "2026-12-19T15:30:00",
           "end": null,
-          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
-          "neighborhood": "Isle Of Palms",
-          "url": "https://the-windjammer.com/events/",
-          "description": "$15 ADV / $20 DOS December 18, 2026 Doors at 9:00 pm 21 Up ARTIST WEBSITE https://linktr.ee/macelynbatten? Charleston-based country singer/songwriter from southeastern NC. Southern singer/songwriter/wearer of many hats.",
-          "price": 15.0,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Heal with Hearts Kids drum circle ON THE DECK @ CHS POUR HOUSE Saturday December 19th 2026 Deck Bar opens at 3pm Drum Circle 330pm -430pm FREE",
+          "price": 0.0,
           "source": "Holy City Sinner",
           "category": "outdoor_music",
-          "score": 0.504,
+          "score": 0.479,
           "tier": "low",
           "recurring": false
         },
@@ -234,6 +264,23 @@
           "recurring": false
         },
         {
+          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
+          "start": "2026-12-19T12:00:00",
+          "end": null,
+          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://citygalleryatwaterfrontpark.com/",
+          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
+      "overflow": [
+        {
           "title": "\"Quiet Absence\"",
           "start": "2026-12-19T10:00:00",
           "end": null,
@@ -247,9 +294,7 @@
           "score": 0.313,
           "tier": "low",
           "recurring": false
-        }
-      ],
-      "overflow": [
+        },
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-18T10:00:00",
@@ -388,21 +433,6 @@
           "recurring": true
         },
         {
-          "title": "A Very Krug Christmas",
-          "start": "2026-12-15T17:30:00",
-          "end": null,
-          "venue": "Zero George, 0 George St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/food-bev/the-restaurant-at-zero-george-announces-holiday-events/",
-          "description": "The Restaurant at Zero George has announced its upcoming holiday events, including wreath making, a Champagne dinner experience and a New Year's Eve celebration.\u2026",
-          "price": 250.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.506,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "Holiday Movie Night",
           "start": "2026-12-16T18:00:00",
           "end": null,
@@ -419,7 +449,7 @@
         },
         {
           "title": "Letters to Santa",
-          "start": "2026-12-15",
+          "start": "2026-12-16",
           "end": null,
           "venue": "Freshfields Village, 165 Village Green Ln, Kiawah Island, SC",
           "neighborhood": "Kiawah",
@@ -434,7 +464,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-15T17:30:00",
+          "start": "2026-12-16T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -493,6 +523,21 @@
           "recurring": false
         },
         {
+          "title": "Karaoke",
+          "start": "2026-12-17T18:00:00",
+          "end": null,
+          "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
+          "description": "Karaoke every Thursday from 6-9 p.m.",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.39,
+          "tier": "low",
+          "recurring": true
+        },
+        {
           "title": "Step Dog",
           "start": "2026-12-17T18:00:00",
           "end": null,
@@ -539,7 +584,7 @@
         },
         {
           "title": "Charleston Christmas Special",
-          "start": "2026-12-15T19:00:00",
+          "start": "2026-12-16T19:00:00",
           "end": null,
           "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
           "neighborhood": "Charleston",
@@ -564,21 +609,6 @@
           "source": "Holy City Sinner",
           "category": "other_drinking",
           "score": 0.289,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Kanika\u00a0Moore\u00a0& The\u00a0Brown Eyed Bois",
-          "start": "2026-12-15T18:00:00",
-          "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "Kanika Moore & The Brown Eyed Bois > featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Corey Stephens (Motown Throwdown, Broken Speakers, Josh Roberts and the Hinges) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut? , Little Bird ) Charleston Pou\u2026",
-          "price": 10.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.277,
           "tier": "low",
           "recurring": false
         },
@@ -611,6 +641,21 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
+        },
+        {
+          "title": "Karaoke Night",
+          "start": "2026-12-16T20:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.236,
+          "tier": "low",
+          "recurring": true
         }
       ],
       "recurring": [
