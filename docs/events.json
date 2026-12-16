@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-16 12:43 AM EST",
+  "fetched_at": "2026-12-16 11:53 AM EST",
   "counts": {
-    "raw": 179,
+    "raw": 168,
     "scored": 59,
     "this_weekend": 17,
     "next_weekend": 0
@@ -29,7 +29,7 @@
           "end": null,
           "venue": "Hutson Alley",
           "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/holidays-on-hutson-returns-to-downtown-charleston-with-night/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Holy City Hospitality has announced the return of its fourth annual Holidays on Hutson celebration, taking place Thursday, Dec. 3, through Tuesday, Dec. 22, in historic Hutson Alley off John Street in downtown Charleston.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
@@ -348,7 +348,7 @@
           "end": null,
           "venue": "Hutson Alley",
           "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/holidays-on-hutson-returns-to-downtown-charleston-with-night/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Holy City Hospitality has announced the return of its fourth annual Holidays on Hutson celebration, taking place Thursday, Dec. 3, through Tuesday, Dec. 22, in historic Hutson Alley off John Street in downtown Charleston.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
@@ -725,7 +725,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
