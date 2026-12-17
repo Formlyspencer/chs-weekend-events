@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-17 07:39 AM EST",
+  "fetched_at": "2026-12-17 02:36 PM EST",
   "counts": {
     "raw": 163,
     "scored": 58,
-    "this_weekend": 24,
+    "this_weekend": 25,
     "next_weekend": 0
   },
   "dedup_log": [
@@ -34,6 +34,21 @@
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "maker_market",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Holiday Block Party/5th Annual Marsh Market",
+          "start": "2026-12-19T10:00:00",
+          "end": null,
+          "venue": "Sightsee, 698 Rutledge Ave, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.instagram.com/p/DgvLerVEuDX/?img_index=1",
+          "description": null,
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_festival",
           "score": 0.92,
           "tier": "high",
           "recurring": false
@@ -431,21 +446,6 @@
           "recurring": false
         },
         {
-          "title": "\"Quiet Absence\"",
-          "start": "2026-12-20T12:00:00",
-          "end": null,
-          "venue": "Meyer Vogl Gallery, 122 Meeting St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/meyer-vogl-gallery-presents-carlos-san-mill%C3%A1n%E2%80%99s-quiet-absenc/",
-          "description": "Meyer Vogl Gallery will present Quiet Absence , a solo exhibition by Spanish painter Carlos San Mill\u00e1n, opening Friday, Dec. 4, and remaining on view through the end of the month.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "art_event",
-          "score": 0.313,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-18T10:00:00",
           "end": null,
@@ -770,7 +770,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.instagram.com/follybeachfarmersmarket/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
