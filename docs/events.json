@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-17 02:36 PM EST",
+  "fetched_at": "2026-12-17 07:18 PM EST",
   "counts": {
-    "raw": 163,
-    "scored": 58,
+    "raw": 164,
+    "scored": 59,
     "this_weekend": 25,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=58",
+    "input_count=59",
     "pre_dup_group venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00|src=Manual', 'Holiday Market@2026-12-19 09:00:00|src=Holy City Sinner']",
     "pre_dup_group venue=holy city brewing date=2026-12-19: ['Buy Local Block Party@2026-12-19 11:00:00|src=Holy City Sinner', 'Holy City Christmas 2026@2026-12-19 18:00:00|src=Holy City Sinner']",
     "survivor venue=marion square date=2026-12-19: ['Downtown Charleston Farmers Market@2026-12-19 08:00:00', 'Holiday Market@2026-12-19 09:00:00']",
     "survivor venue=holy city brewing date=2026-12-19: ['Buy Local Block Party@2026-12-19 11:00:00', 'Holy City Christmas 2026@2026-12-19 18:00:00']",
-    "output_count=58"
+    "output_count=59"
   ],
   "buckets": {
     "today": "2026-12-17",
@@ -59,7 +59,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://fireflydistillery.com/events/",
           "description": "Holy City Holiday Market| December 19th & 20th \ufeff The 12th Annual Holy City Holiday Market is back at Firefly Distillery for a festive two-day shopping weekend in the heart of Park Circle.\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -104,7 +104,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://fireflydistillery.com/events/",
           "description": "Holy City Holiday Market| December 19th & 20th \ufeff The 12th Annual Holy City Holiday Market is back at Firefly Distillery for a festive two-day shopping weekend in the heart of Park Circle.\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -421,7 +421,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://fireflydistillery.com/events/",
           "description": "Music Bingo & Live Music with Chris Boone| Friday, December 18th \ufeff Get ready for an exciting night of fun, music, and cocktails at our Music Bingo Night! This unique twist on \u201cName That Tune\u201d meets \u201cBingo\u201d as you listen to hit songs, identify them, and mark them off your Bingo ca\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -770,7 +770,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
