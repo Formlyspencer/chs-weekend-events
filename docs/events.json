@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-22 03:44 PM EST",
+  "fetched_at": "2026-12-22 08:08 PM EST",
   "counts": {
     "raw": 161,
-    "scored": 49,
+    "scored": 51,
     "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=49",
-    "output_count=49"
+    "input_count=51",
+    "output_count=51"
   ],
   "buckets": {
     "today": "2026-12-22",
@@ -474,6 +474,21 @@
           "recurring": false
         },
         {
+          "title": "LINE DANCING with Loren",
+          "start": "2026-12-22T18:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "LINE DANCING with Loren (Every Tuesday) FREE August 11, 2026 Doors at 6:00 pm 21 Up or with their Parent",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.263,
+          "tier": "low",
+          "recurring": true
+        },
+        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-24T10:00:00",
           "end": null,
@@ -502,6 +517,21 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
+        },
+        {
+          "title": "Karaoke Night",
+          "start": "2026-12-23T20:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.236,
+          "tier": "low",
+          "recurring": true
         }
       ],
       "recurring": [
@@ -526,7 +556,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://fireflydistillery.com/events/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax. Saturdays at the Distillery is all about laid-back daytime vibes, cold cocktails, and enjoying the distillery before the night kicks in.\u2026",
           "price": null,
           "source": "Holy City Sinner",
