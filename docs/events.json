@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-24 04:57 AM EST",
+  "fetched_at": "2026-12-24 01:28 PM EST",
   "counts": {
     "raw": 165,
-    "scored": 56,
+    "scored": 55,
     "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=56",
-    "output_count=56"
+    "input_count=55",
+    "output_count=55"
   ],
   "buckets": {
     "today": "2026-12-24",
@@ -481,7 +481,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.instagram.com/follybeachfarmersmarket/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
@@ -559,21 +559,6 @@
           "score": 0.55,
           "tier": "medium",
           "recurring": true
-        },
-        {
-          "title": "Last Chance to Dance: NYE with The Psycodelics",
-          "start": "2026-12-30T22:00:00",
-          "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "Last Chance to Dance: NYE with The Psycodelics. @ Charleston Pour House 12.30 / 12.31.26 12.30 Psycodelics w/ tba 9pm doors /10pm show *after dead on the deck w/ Reckoning* $30 advance /$35 day of show 12.31 Psycodelics w/ Sam Fribush 8pm doors /9pm show $30 advance / $35 day of\u2026",
-          "price": 30.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.528,
-          "tier": "low",
-          "recurring": false
         },
         {
           "title": "Blue Dogs",
