@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-23 01:50 PM EST",
+  "fetched_at": "2026-12-23 08:14 PM EST",
   "counts": {
-    "raw": 163,
-    "scored": 52,
+    "raw": 164,
+    "scored": 53,
     "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=52",
-    "output_count=52"
+    "input_count=53",
+    "output_count=53"
   ],
   "buckets": {
     "today": "2026-12-23",
@@ -419,7 +419,7 @@
           "end": null,
           "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Karaoke every Thursday from 6-9 p.m.",
           "price": null,
           "source": "Holy City Sinner",
@@ -556,7 +556,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
