@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-23 08:14 PM EST",
+  "fetched_at": "2026-12-24 04:57 AM EST",
   "counts": {
-    "raw": 164,
-    "scored": 53,
+    "raw": 165,
+    "scored": 56,
     "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=53",
-    "output_count=53"
+    "input_count=56",
+    "output_count=56"
   ],
   "buckets": {
-    "today": "2026-12-23",
+    "today": "2026-12-24",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -354,36 +354,6 @@
           "recurring": false
         },
         {
-          "title": "Live Music",
-          "start": "2026-12-23T18:00:00",
-          "end": null,
-          "venue": "The Washout, 41 Center St, Folly Beach, SC",
-          "neighborhood": "Folly Beach",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.55,
-          "tier": "medium",
-          "recurring": true
-        },
-        {
-          "title": "Holiday Festival of Lights",
-          "start": "2026-12-23T17:30:00",
-          "end": null,
-          "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
-          "neighborhood": "James Island",
-          "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
-          "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026.\u2026",
-          "price": 15.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_festival",
-          "score": 0.475,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "City Lights Nights",
           "start": "2026-12-24T17:00:00",
           "end": null,
@@ -399,47 +369,17 @@
           "recurring": true
         },
         {
-          "title": "Ice Skating on the Point",
-          "start": "2026-12-23T14:00:00",
-          "end": null,
-          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
-          "neighborhood": "Mt Pleasant",
-          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
-          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
-          "price": 18.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.429,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "Karaoke",
           "start": "2026-12-24T18:00:00",
           "end": null,
           "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
           "description": "Karaoke every Thursday from 6-9 p.m.",
           "price": null,
           "source": "Holy City Sinner",
           "category": "brewery_event",
           "score": 0.39,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "SOUL NITE: Live Music at The Burgundy Lounge",
-          "start": "2026-12-23T21:00:00",
-          "end": null,
-          "venue": "Starlight Motor Inn, 3245 Rivers Ave., North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Live music every Wednesday night-- Never a Cover, Always a Vibe The Burgundy Lounge presents Soul Nite featuring some of Charleston's best musical acts, like Bill Wilson & The Ingredients, Jeff Caldwell, Kanika Moore and more.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.323,
           "tier": "low",
           "recurring": true
         },
@@ -472,21 +412,6 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
-        },
-        {
-          "title": "Karaoke Night",
-          "start": "2026-12-23T20:00:00",
-          "end": null,
-          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
-          "neighborhood": "Isle Of Palms",
-          "url": "https://the-windjammer.com/events/",
-          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.236,
-          "tier": "low",
-          "recurring": true
         }
       ],
       "recurring": [
@@ -621,8 +546,68 @@
       "overflow": [],
       "weekdays": [
         {
+          "title": "Live Music",
+          "start": "2026-12-30T18:00:00",
+          "end": null,
+          "venue": "The Washout, 41 Center St, Folly Beach, SC",
+          "neighborhood": "Folly Beach",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.55,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Last Chance to Dance: NYE with The Psycodelics",
+          "start": "2026-12-30T22:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Last Chance to Dance: NYE with The Psycodelics. @ Charleston Pour House 12.30 / 12.31.26 12.30 Psycodelics w/ tba 9pm doors /10pm show *after dead on the deck w/ Reckoning* $30 advance /$35 day of show 12.31 Psycodelics w/ Sam Fribush 8pm doors /9pm show $30 advance / $35 day of\u2026",
+          "price": 30.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.528,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Blue Dogs",
+          "start": "2026-12-29T20:00:00",
+          "end": null,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://charlestonmusichall.com/event/the-blue-dogs/",
+          "description": "The Blue Dogs\u2019 annual December show at Charleston Music Hall has become more than just a concert \u2014 it\u2019s a beloved Lowcountry tradition.\u2026",
+          "price": 500.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.506,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Holiday Festival of Lights",
           "start": "2026-12-28T17:30:00",
+          "end": null,
+          "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
+          "neighborhood": "James Island",
+          "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
+          "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026.\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_festival",
+          "score": 0.475,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Holiday Festival of Lights",
+          "start": "2026-12-29T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -666,6 +651,21 @@
           "recurring": false
         },
         {
+          "title": "SOUL NITE: Live Music at The Burgundy Lounge",
+          "start": "2026-12-30T21:00:00",
+          "end": null,
+          "venue": "Starlight Motor Inn, 3245 Rivers Ave., North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Live music every Wednesday night-- Never a Cover, Always a Vibe The Burgundy Lounge presents Soul Nite featuring some of Charleston's best musical acts, like Bill Wilson & The Ingredients, Jeff Caldwell, Kanika Moore and more.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.323,
+          "tier": "low",
+          "recurring": true
+        },
+        {
           "title": "Seafood Tower Hour",
           "start": "2026-12-28T17:00:00",
           "end": null,
@@ -679,6 +679,21 @@
           "score": 0.301,
           "tier": "low",
           "recurring": true
+        },
+        {
+          "title": "Kanika\u00a0Moore\u00a0& The\u00a0Brown Eyed Bois",
+          "start": "2026-12-29T18:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Kanika Moore & The Brown Eyed Bois > featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Corey Stephens (Motown Throwdown, Broken Speakers, Josh Roberts and the Hinges) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut? , Little Bird ) Charleston Pou\u2026",
+          "price": 10.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.277,
+          "tier": "low",
+          "recurring": false
         },
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
@@ -696,17 +711,17 @@
           "recurring": false
         },
         {
-          "title": "\"Quiet Absence\"",
-          "start": "2026-12-28T10:00:00",
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2026-12-30T10:00:00",
           "end": null,
-          "venue": "Meyer Vogl Gallery, 122 Meeting St, Charleston, SC",
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
           "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/meyer-vogl-gallery-presents-carlos-san-mill%C3%A1n%E2%80%99s-quiet-absenc/",
-          "description": "Meyer Vogl Gallery will present Quiet Absence , a solo exhibition by Spanish painter Carlos San Mill\u00e1n, opening Friday, Dec. 4, and remaining on view through the end of the month.\u2026",
-          "price": null,
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
           "source": "Holy City Sinner",
           "category": "art_event",
-          "score": 0.172,
+          "score": 0.192,
           "tier": "low",
           "recurring": false
         }
