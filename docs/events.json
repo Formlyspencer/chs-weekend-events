@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-28 05:09 PM EST",
+  "fetched_at": "2026-12-29 01:30 AM EST",
   "counts": {
-    "raw": 159,
+    "raw": 160,
     "scored": 68,
-    "this_weekend": 8,
+    "this_weekend": 10,
     "next_weekend": 0
   },
   "dedup_log": [
@@ -11,7 +11,7 @@
     "output_count=68"
   ],
   "buckets": {
-    "today": "2026-12-28",
+    "today": "2026-12-29",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -35,6 +35,21 @@
           "recurring": false
         },
         {
+          "title": "Oyster Roast & Doggie Adoption Event",
+          "start": "2027-01-03T16:00:00",
+          "end": null,
+          "venue": "Lowlife Bar, 106 E Hudson Ave, Folly Beach, SC",
+          "neighborhood": "Folly Beach",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "See image for more info",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "food_festival",
+          "score": 0.85,
+          "tier": "high",
+          "recurring": false
+        },
+        {
           "title": "Ice Skating on the Point",
           "start": "2027-01-02T14:00:00",
           "end": null,
@@ -51,7 +66,7 @@
         },
         {
           "title": "Ice Skating on the Point",
-          "start": "2027-01-01T12:00:00",
+          "start": "2027-01-03T14:00:00",
           "end": null,
           "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
@@ -60,7 +75,7 @@
           "price": 18.0,
           "source": "Holy City Sinner",
           "category": "holiday_event",
-          "score": 0.663,
+          "score": 0.78,
           "tier": "medium",
           "recurring": false
         },
@@ -110,6 +125,21 @@
           "recurring": false
         },
         {
+          "title": "The Night Shift x Silk Road on the Inside Stage",
+          "start": "2027-01-02T19:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "$10 January 2, 2027 Doors at 9:00 pm 21 Up",
+          "price": 10.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2027-01-02T10:00:00",
           "end": null,
@@ -141,6 +171,51 @@
         }
       ],
       "overflow": [
+        {
+          "title": "Ice Skating on the Point",
+          "start": "2027-01-01T12:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.663,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
+          "start": "2027-01-03T12:00:00",
+          "end": null,
+          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://citygalleryatwaterfrontpark.com/",
+          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2027-01-03T13:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2027-01-01T10:00:00",
@@ -492,7 +567,7 @@
           "title": "New Year's Eve on the Creek",
           "start": "2026-12-31T21:00:00",
           "end": null,
-          "venue": "Tavern & Table, 100 Church St, Mt Pleasant, SC",
+          "venue": "Red's Ice House, 98 Church St., Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
           "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Two waterfront venues. Two live bands. Two DJs. One massive New Year's Eve party on Shem Creek. Our biggest party of the year sells out every year, and we're doing it again. Red's Ice House and Tavern & Table are teaming up to send off 2026 in style.\u2026",
@@ -580,7 +655,7 @@
         },
         {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-28T17:30:00",
+          "start": "2026-12-29T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -610,7 +685,7 @@
         },
         {
           "title": "Ice Skating on the Point",
-          "start": "2026-12-28T14:00:00",
+          "start": "2026-12-29T14:00:00",
           "end": null,
           "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
@@ -680,21 +755,6 @@
           "source": "Holy City Sinner",
           "category": "outdoor_music",
           "score": 0.323,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "Seafood Tower Hour",
-          "start": "2026-12-28T17:00:00",
-          "end": null,
-          "venue": "Hank\u2019s Seafood Restaurant, 10 Hayne Street, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.hanksseafoodrestaurant.com/event/seafood-tower-hour/",
-          "description": "Monday\u2013Wednesday | 5\u20136PM Golden hour just got a glow up. Join us for half price seafood towers and champagne every Monday through Wednesday from 5\u20136PM. Fresh oysters. Chilled lobster. Bubbles flowing. Launching March 2",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "other_drinking",
-          "score": 0.301,
           "tier": "low",
           "recurring": true
         },
