@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-29 12:00 PM EST",
+  "fetched_at": "2026-12-29 06:15 PM EST",
   "counts": {
     "raw": 160,
-    "scored": 68,
-    "this_weekend": 10,
+    "scored": 67,
+    "this_weekend": 9,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=68",
-    "output_count=68"
+    "input_count=67",
+    "output_count=67"
   ],
   "buckets": {
     "today": "2026-12-29",
@@ -35,21 +35,6 @@
           "recurring": false
         },
         {
-          "title": "Oyster Roast & Doggie Adoption Event",
-          "start": "2027-01-03T16:00:00",
-          "end": null,
-          "venue": "Lowlife Bar, 106 E Hudson Ave, Folly Beach, SC",
-          "neighborhood": "Folly Beach",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "See image for more info",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "food_festival",
-          "score": 0.85,
-          "tier": "high",
-          "recurring": false
-        },
-        {
           "title": "Ice Skating on the Point",
           "start": "2027-01-02T14:00:00",
           "end": null,
@@ -66,7 +51,7 @@
         },
         {
           "title": "Ice Skating on the Point",
-          "start": "2027-01-03T14:00:00",
+          "start": "2027-01-01T12:00:00",
           "end": null,
           "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
@@ -75,7 +60,7 @@
           "price": 18.0,
           "source": "Holy City Sinner",
           "category": "holiday_event",
-          "score": 0.78,
+          "score": 0.663,
           "tier": "medium",
           "recurring": false
         },
@@ -172,21 +157,6 @@
       ],
       "overflow": [
         {
-          "title": "Ice Skating on the Point",
-          "start": "2027-01-01T12:00:00",
-          "end": null,
-          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
-          "neighborhood": "Mt Pleasant",
-          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
-          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
-          "price": 18.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.663,
-          "tier": "medium",
-          "recurring": false
-        },
-        {
           "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
           "start": "2027-01-03T12:00:00",
           "end": null,
@@ -194,21 +164,6 @@
           "neighborhood": "Charleston",
           "url": "https://citygalleryatwaterfrontpark.com/",
           "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "art_event",
-          "score": 0.35,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
-          "start": "2027-01-03T13:00:00",
-          "end": null,
-          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
-          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "art_event",
@@ -567,7 +522,7 @@
           "title": "New Year's Eve on the Creek",
           "start": "2026-12-31T21:00:00",
           "end": null,
-          "venue": "Red's Ice House, 98 Church St., Mt Pleasant, SC",
+          "venue": "Tavern & Table, 100 Church St, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
           "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Two waterfront venues. Two live bands. Two DJs. One massive New Year's Eve party on Shem Creek. Our biggest party of the year sells out every year, and we're doing it again. Red's Ice House and Tavern & Table are teaming up to send off 2026 in style.\u2026",
@@ -759,6 +714,21 @@
           "recurring": true
         },
         {
+          "title": "LINE DANCING with Loren",
+          "start": "2026-12-29T18:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "LINE DANCING with Loren (Every Tuesday) FREE August 11, 2026 Doors at 6:00 pm 21 Up or with their Parent",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.263,
+          "tier": "low",
+          "recurring": true
+        },
+        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-31T10:00:00",
           "end": null,
@@ -796,7 +766,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://fireflydistillery.com/events/",
           "description": "Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax. Saturdays at the Distillery is all about laid-back daytime vibes, cold cocktails, and enjoying the distillery before the night kicks in.\u2026",
           "price": null,
           "source": "Holy City Sinner",
