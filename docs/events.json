@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-29 06:15 PM EST",
+  "fetched_at": "2026-12-30 12:36 AM EST",
   "counts": {
-    "raw": 160,
-    "scored": 67,
-    "this_weekend": 9,
+    "raw": 162,
+    "scored": 66,
+    "this_weekend": 10,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=67",
-    "output_count=67"
+    "input_count=66",
+    "output_count=66"
   ],
   "buckets": {
-    "today": "2026-12-29",
+    "today": "2026-12-30",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -35,6 +35,21 @@
           "recurring": false
         },
         {
+          "title": "Oyster Roast & Doggie Adoption Event",
+          "start": "2027-01-03T16:00:00",
+          "end": null,
+          "venue": "Lowlife Bar, 106 E Hudson Ave, Folly Beach, SC",
+          "neighborhood": "Folly Beach",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "See image for more info",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "food_festival",
+          "score": 0.85,
+          "tier": "high",
+          "recurring": false
+        },
+        {
           "title": "Ice Skating on the Point",
           "start": "2027-01-02T14:00:00",
           "end": null,
@@ -51,7 +66,7 @@
         },
         {
           "title": "Ice Skating on the Point",
-          "start": "2027-01-01T12:00:00",
+          "start": "2027-01-03T14:00:00",
           "end": null,
           "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
@@ -60,7 +75,7 @@
           "price": 18.0,
           "source": "Holy City Sinner",
           "category": "holiday_event",
-          "score": 0.663,
+          "score": 0.78,
           "tier": "medium",
           "recurring": false
         },
@@ -157,6 +172,21 @@
       ],
       "overflow": [
         {
+          "title": "Ice Skating on the Point",
+          "start": "2027-01-01T12:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.663,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
           "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
           "start": "2027-01-03T12:00:00",
           "end": null,
@@ -164,6 +194,21 @@
           "neighborhood": "Charleston",
           "url": "https://citygalleryatwaterfrontpark.com/",
           "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2027-01-03T13:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "art_event",
@@ -594,23 +639,8 @@
           "recurring": false
         },
         {
-          "title": "Blue Dogs",
-          "start": "2026-12-29T20:00:00",
-          "end": null,
-          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://charlestonmusichall.com/event/the-blue-dogs/",
-          "description": "The Blue Dogs\u2019 annual December show at Charleston Music Hall has become more than just a concert \u2014 it\u2019s a beloved Lowcountry tradition.\u2026",
-          "price": 500.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.506,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "Holiday Festival of Lights",
-          "start": "2026-12-29T17:30:00",
+          "start": "2026-12-30T17:30:00",
           "end": null,
           "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
           "neighborhood": "James Island",
@@ -640,7 +670,7 @@
         },
         {
           "title": "Ice Skating on the Point",
-          "start": "2026-12-29T14:00:00",
+          "start": "2026-12-30T14:00:00",
           "end": null,
           "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
@@ -689,7 +719,7 @@
           "end": null,
           "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
           "description": "Karaoke every Thursday from 6-9 p.m.",
           "price": null,
           "source": "Holy City Sinner",
@@ -710,21 +740,6 @@
           "source": "Holy City Sinner",
           "category": "outdoor_music",
           "score": 0.323,
-          "tier": "low",
-          "recurring": true
-        },
-        {
-          "title": "LINE DANCING with Loren",
-          "start": "2026-12-29T18:00:00",
-          "end": null,
-          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
-          "neighborhood": "Isle Of Palms",
-          "url": "https://the-windjammer.com/events/",
-          "description": "LINE DANCING with Loren (Every Tuesday) FREE August 11, 2026 Doors at 6:00 pm 21 Up or with their Parent",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.263,
           "tier": "low",
           "recurring": true
         },
@@ -757,6 +772,21 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
+        },
+        {
+          "title": "Karaoke Night",
+          "start": "2026-12-30T20:00:00",
+          "end": null,
+          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
+          "neighborhood": "Isle Of Palms",
+          "url": "https://the-windjammer.com/events/",
+          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.236,
+          "tier": "low",
+          "recurring": true
         }
       ],
       "recurring": [
@@ -766,7 +796,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://fireflydistillery.com/events/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax. Saturdays at the Distillery is all about laid-back daytime vibes, cold cocktails, and enjoying the distillery before the night kicks in.\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -811,7 +841,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "url": "https://www.instagram.com/follybeachfarmersmarket/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
@@ -874,7 +904,38 @@
       ],
       "events": [],
       "overflow": [],
-      "weekdays": [],
+      "weekdays": [
+        {
+          "title": "Seafood Tower Hour",
+          "start": "2027-01-04T17:00:00",
+          "end": null,
+          "venue": "Hank\u2019s Seafood Restaurant, 10 Hayne Street, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.hanksseafoodrestaurant.com/event/seafood-tower-hour/",
+          "description": "Monday\u2013Wednesday | 5\u20136PM Golden hour just got a glow up. Join us for half price seafood towers and champagne every Monday through Wednesday from 5\u20136PM. Fresh oysters. Chilled lobster. Bubbles flowing. Launching March 2",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.301,
+          "tier": "low",
+          "recurring": true
+        },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2027-01-04T10:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.192,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
       "recurring": [
         {
           "title": "Pour House Farmers Market",
