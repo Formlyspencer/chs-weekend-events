@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-30 08:52 AM EST",
+  "fetched_at": "2026-12-30 04:07 PM EST",
   "counts": {
-    "raw": 162,
-    "scored": 66,
-    "this_weekend": 10,
+    "raw": 164,
+    "scored": 68,
+    "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=66",
-    "output_count=66"
+    "input_count=68",
+    "output_count=68"
   ],
   "buckets": {
     "today": "2026-12-30",
@@ -50,6 +50,21 @@
           "recurring": false
         },
         {
+          "title": "Good Dog - NYE Hot Dog Pop-up",
+          "start": "2027-01-01T13:00:00",
+          "end": null,
+          "venue": "Two Blokes Brewing \u2014 Cannon, 114 Cannon St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://eventvesta.com/events/178983/t/tickets",
+          "description": "Good Dog will be popping up on the patio at Cannon to help us bring in the New Year 1-5pm with a gourmet hot dog menu featuring the Caviar Dog, Van Helsing, and more! Come grab a beer and a dog and watch some football with us!",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.782,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
           "title": "Ice Skating on the Point",
           "start": "2027-01-02T14:00:00",
           "end": null,
@@ -76,6 +91,21 @@
           "source": "Holy City Sinner",
           "category": "holiday_event",
           "score": 0.78,
+          "tier": "medium",
+          "recurring": false
+        },
+        {
+          "title": "Butter Me Up Bakery Pop-Up",
+          "start": "2027-01-03T11:00:00",
+          "end": null,
+          "venue": "Two Blokes Brewing \u2014 Cannon, 114 Cannon St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://eventvesta.com/events/178984/t/tickets",
+          "description": "Butter Me Up Bakery will be at Two Blokes Sunday after Sculpt Class with The Drop In, selling sourdough loaves, cinnamon rolls, cookies, and other baked goods until 2PM!",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.743,
           "tier": "medium",
           "recurring": false
         },
@@ -567,7 +597,7 @@
           "title": "New Year's Eve on the Creek",
           "start": "2026-12-31T21:00:00",
           "end": null,
-          "venue": "Tavern & Table, 100 Church St, Mt Pleasant, SC",
+          "venue": "Red's Ice House, 98 Church St., Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
           "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Two waterfront venues. Two live bands. Two DJs. One massive New Year's Eve party on Shem Creek. Our biggest party of the year sells out every year, and we're doing it again. Red's Ice House and Tavern & Table are teaming up to send off 2026 in style.\u2026",
