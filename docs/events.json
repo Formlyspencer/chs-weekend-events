@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-30 04:07 PM EST",
+  "fetched_at": "2026-12-31 12:38 AM EST",
   "counts": {
-    "raw": 164,
-    "scored": 68,
+    "raw": 165,
+    "scored": 62,
     "this_weekend": 12,
     "next_weekend": 0
   },
   "dedup_log": [
-    "input_count=68",
-    "output_count=68"
+    "input_count=62",
+    "output_count=62"
   ],
   "buckets": {
-    "today": "2026-12-30",
+    "today": "2026-12-31",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -597,7 +597,7 @@
           "title": "New Year's Eve on the Creek",
           "start": "2026-12-31T21:00:00",
           "end": null,
-          "venue": "Red's Ice House, 98 Church St., Mt Pleasant, SC",
+          "venue": "Tavern & Table, 100 Church St, Mt Pleasant, SC",
           "neighborhood": "Mt Pleasant",
           "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Two waterfront venues. Two live bands. Two DJs. One massive New Year's Eve party on Shem Creek. Our biggest party of the year sells out every year, and we're doing it again. Red's Ice House and Tavern & Table are teaming up to send off 2026 in style.\u2026",
@@ -607,21 +607,6 @@
           "score": 0.585,
           "tier": "medium",
           "recurring": false
-        },
-        {
-          "title": "Live Music",
-          "start": "2026-12-30T18:00:00",
-          "end": null,
-          "venue": "The Washout, 41 Center St, Folly Beach, SC",
-          "neighborhood": "Folly Beach",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.55,
-          "tier": "medium",
-          "recurring": true
         },
         {
           "title": "Fishcaddy Shack: NYE at Sullivan\u2019s Fish Camp",
@@ -654,36 +639,6 @@
           "recurring": false
         },
         {
-          "title": "Last Chance to Dance: NYE with The Psycodelics",
-          "start": "2026-12-30T22:00:00",
-          "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "Last Chance to Dance: NYE with The Psycodelics. @ Charleston Pour House 12.30 / 12.31.26 12.30 Psycodelics w/ tba 9pm doors /10pm show *after dead on the deck w/ Reckoning* $30 advance /$35 day of show 12.31 Psycodelics w/ Sam Fribush 8pm doors /9pm show $30 advance / $35 day of\u2026",
-          "price": 30.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.528,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Holiday Festival of Lights",
-          "start": "2026-12-30T17:30:00",
-          "end": null,
-          "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
-          "neighborhood": "James Island",
-          "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
-          "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026.\u2026",
-          "price": 15.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_festival",
-          "score": 0.475,
-          "tier": "low",
-          "recurring": false
-        },
-        {
           "title": "City Lights Nights",
           "start": "2026-12-31T17:00:00",
           "end": null,
@@ -697,21 +652,6 @@
           "score": 0.44,
           "tier": "low",
           "recurring": true
-        },
-        {
-          "title": "Ice Skating on the Point",
-          "start": "2026-12-30T14:00:00",
-          "end": null,
-          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
-          "neighborhood": "Mt Pleasant",
-          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
-          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
-          "price": 18.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.429,
-          "tier": "low",
-          "recurring": false
         },
         {
           "title": "Futurebirds",
@@ -759,21 +699,6 @@
           "recurring": true
         },
         {
-          "title": "SOUL NITE: Live Music at The Burgundy Lounge",
-          "start": "2026-12-30T21:00:00",
-          "end": null,
-          "venue": "Starlight Motor Inn, 3245 Rivers Ave., North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
-          "description": "Live music every Wednesday night-- Never a Cover, Always a Vibe The Burgundy Lounge presents Soul Nite featuring some of Charleston's best musical acts, like Bill Wilson & The Ingredients, Jeff Caldwell, Kanika Moore and more.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.323,
-          "tier": "low",
-          "recurring": true
-        },
-        {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2026-12-31T10:00:00",
           "end": null,
@@ -802,21 +727,6 @@
           "score": 0.262,
           "tier": "low",
           "recurring": false
-        },
-        {
-          "title": "Karaoke Night",
-          "start": "2026-12-30T20:00:00",
-          "end": null,
-          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
-          "neighborhood": "Isle Of Palms",
-          "url": "https://the-windjammer.com/events/",
-          "description": "21Up 8PM to 11PM Karaoke Night Every Wednesday With DJ JC",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.236,
-          "tier": "low",
-          "recurring": true
         }
       ],
       "recurring": [
@@ -826,7 +736,7 @@
           "end": null,
           "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
           "neighborhood": "North Charleston",
-          "url": "https://fireflydistillery.com/events/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax. Saturdays at the Distillery is all about laid-back daytime vibes, cold cocktails, and enjoying the distillery before the night kicks in.\u2026",
           "price": null,
           "source": "Holy City Sinner",
@@ -871,7 +781,7 @@
           "end": null,
           "venue": "1630 Folly Road, Charleston, SC",
           "neighborhood": "Folly",
-          "url": "https://www.instagram.com/follybeachfarmersmarket/",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
           "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
           "price": null,
           "source": "Holy City Sinner",
@@ -953,6 +863,21 @@
         {
           "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
           "start": "2027-01-04T10:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.192,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2027-01-06T10:00:00",
           "end": null,
           "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
           "neighborhood": "Charleston",
