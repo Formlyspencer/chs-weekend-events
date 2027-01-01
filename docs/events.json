@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2027-01-01 12:57 AM EST",
+  "fetched_at": "2027-01-01 09:49 AM EST",
   "counts": {
     "raw": 174,
-    "scored": 48,
+    "scored": 47,
     "this_weekend": 12,
     "next_weekend": 8
   },
   "dedup_log": [
-    "input_count=48",
+    "input_count=47",
     "pre_dup_group venue=charleston pour house date=2027-01-08: ['Campbell and Sons@2027-01-08 18:00:00|src=Holy City Sinner', '54\\xa0Bicycles: Preserving the Live Mu@2027-01-08 21:00:00|src=Holy City Sinner']",
     "survivor venue=charleston pour house date=2027-01-08: ['Campbell and Sons@2027-01-08 18:00:00', '54\\xa0Bicycles: Preserving the Live Mu@2027-01-08 21:00:00']",
-    "output_count=48"
+    "output_count=47"
   ],
   "buckets": {
     "today": "2027-01-01",
@@ -652,21 +652,6 @@
           "source": "Manual",
           "category": "farmers_market",
           "score": 0.655,
-          "tier": "medium",
-          "recurring": true
-        },
-        {
-          "title": "Sea Island Farmers Market",
-          "start": "2027-01-09T09:30:00",
-          "end": null,
-          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
-          "neighborhood": "Charleston",
-          "url": "https://www.seaislandfarmersmarket.com/",
-          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "farmers_market",
-          "score": 0.587,
           "tier": "medium",
           "recurring": true
         },
