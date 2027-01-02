@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2027-01-01 04:37 PM EST",
+  "fetched_at": "2027-01-02 12:27 AM EST",
   "counts": {
-    "raw": 174,
-    "scored": 47,
-    "this_weekend": 12,
-    "next_weekend": 8
+    "raw": 173,
+    "scored": 51,
+    "this_weekend": 7,
+    "next_weekend": 13
   },
   "dedup_log": [
-    "input_count=47",
+    "input_count=51",
     "pre_dup_group venue=charleston pour house date=2027-01-08: ['Campbell and Sons@2027-01-08 18:00:00|src=Holy City Sinner', '54\\xa0Bicycles: Preserving the Live Mu@2027-01-08 21:00:00|src=Holy City Sinner']",
     "survivor venue=charleston pour house date=2027-01-08: ['Campbell and Sons@2027-01-08 18:00:00', '54\\xa0Bicycles: Preserving the Live Mu@2027-01-08 21:00:00']",
-    "output_count=47"
+    "output_count=51"
   ],
   "buckets": {
-    "today": "2027-01-01",
+    "today": "2027-01-02",
     "show_last_weekend": true,
     "this_weekend": {
       "range": [
@@ -21,21 +21,6 @@
         "2027-01-03"
       ],
       "events": [
-        {
-          "title": "REBIRTH NYD: INZO First Light Set",
-          "start": "2027-01-01T20:00:00",
-          "end": null,
-          "venue": "Building 64, 2301 Noisette Blvd, North Charleston, SC",
-          "neighborhood": "North Charleston",
-          "url": "https://impactnye.com/",
-          "description": "IMPACT NYE (Dec 31, 21+): Adventure Club B2B Avello REBIRTH NYD (Jan 1, 18+): INZO First Light Set Where: Building 64 at The Shipyard, Charleston impactnye.com",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.92,
-          "tier": "high",
-          "recurring": false
-        },
         {
           "title": "Oyster Roast & Doggie Adoption Event",
           "start": "2027-01-03T16:00:00",
@@ -49,21 +34,6 @@
           "category": "food_festival",
           "score": 0.85,
           "tier": "high",
-          "recurring": false
-        },
-        {
-          "title": "Good Dog - NYE Hot Dog Pop-up",
-          "start": "2027-01-01T13:00:00",
-          "end": null,
-          "venue": "Two Blokes Brewing \u2014 Cannon, 114 Cannon St., Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://eventvesta.com/events/178983/t/tickets",
-          "description": "Good Dog will be popping up on the patio at Cannon to help us bring in the New Year 1-5pm with a gourmet hot dog menu featuring the Caviar Dog, Van Helsing, and more! Come grab a beer and a dog and watch some football with us!",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.782,
-          "tier": "medium",
           "recurring": false
         },
         {
@@ -109,51 +79,6 @@
           "category": "brewery_event",
           "score": 0.743,
           "tier": "medium",
-          "recurring": false
-        },
-        {
-          "title": "R&B ONLY LIVE",
-          "start": "2027-01-01T20:00:00",
-          "end": null,
-          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://charlestonmusichall.com/event/rb-only-live/",
-          "description": "Sing every word. Dance through your favorite R&B eras. A DJ-led night of classics and modern favorites.",
-          "price": null,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.547,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "FRUTE",
-          "start": "2027-01-01T18:00:00",
-          "end": null,
-          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
-          "neighborhood": "James Island",
-          "url": "https://charlestonpourhouse.com/",
-          "description": "FRUTE Friday 1.1.27 Charleston Pour House Deck Stage $10 advance / $12 day of show Frute is a six-piece psychedelic indie rock band from Atlanta, Georgia, blending infectious grooves, improvisation, and genre-bending songwriting into a sound that's distinctly their own.\u2026",
-          "price": 10.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.504,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "The Piedmont Boys w/ Chasing Phoenix Band on the inside stage",
-          "start": "2027-01-01T21:30:00",
-          "end": null,
-          "venue": "The Windjammer, 1008 Ocean Blvd, Isle of Palms, SC",
-          "neighborhood": "Isle Of Palms",
-          "url": "https://the-windjammer.com/events/",
-          "description": "$15 ADV / $20 DOS January 1, 2027 Doors at 9:00 pm. Show at 9:30 pm. 21Up https://www.thepiedmontboys.com/ https://chasingphoenixband.com/ ABOUT THE PIEDMONT BOYS: Uncorrupted by massive fame, and completely uninterested in chasing trends \u2013 whether in mainstream country or hipste\u2026",
-          "price": 15.0,
-          "source": "Holy City Sinner",
-          "category": "outdoor_music",
-          "score": 0.504,
-          "tier": "low",
           "recurring": false
         },
         {
@@ -204,21 +129,6 @@
       ],
       "overflow": [
         {
-          "title": "Ice Skating on the Point",
-          "start": "2027-01-01T12:00:00",
-          "end": null,
-          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
-          "neighborhood": "Mt Pleasant",
-          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
-          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
-          "price": 18.0,
-          "source": "Holy City Sinner",
-          "category": "holiday_event",
-          "score": 0.663,
-          "tier": "medium",
-          "recurring": false
-        },
-        {
           "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
           "start": "2027-01-03T12:00:00",
           "end": null,
@@ -245,36 +155,6 @@
           "source": "Holy City Sinner",
           "category": "art_event",
           "score": 0.35,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
-          "start": "2027-01-01T10:00:00",
-          "end": null,
-          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
-          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "art_event",
-          "score": 0.297,
-          "tier": "low",
-          "recurring": false
-        },
-        {
-          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
-          "start": "2027-01-01T12:00:00",
-          "end": null,
-          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
-          "neighborhood": "Charleston",
-          "url": "https://citygalleryatwaterfrontpark.com/",
-          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
-          "price": 0.0,
-          "source": "Holy City Sinner",
-          "category": "art_event",
-          "score": 0.297,
           "tier": "low",
           "recurring": false
         }
@@ -370,21 +250,6 @@
           "score": 0.587,
           "tier": "medium",
           "recurring": true
-        },
-        {
-          "title": "Tipsy Tour",
-          "start": "2027-01-01T11:30:00",
-          "end": null,
-          "venue": "Deep Water Vineyard, 6775 Bears Bluff Rd, Wadmalaw Island, SC",
-          "neighborhood": "Wadmalaw Island",
-          "url": "https://deepwatervineyard.com/wadmalaw-island-deep-water-vineyard-events",
-          "description": "Every Friday Grab your friends (or make some new ones) in this unique way to explore the Lowcountry. You\u2019ll be picked up at the visitor\u2019s center downtown on Fridays at 11:30 AM, from there you\u2019ll travel to the home of Charleston\u2019s only domestic winery and vineyard, Deep Water Vin\u2026",
-          "price": 105.0,
-          "source": "Holy City Sinner",
-          "category": "other_drinking",
-          "score": 0.214,
-          "tier": "low",
-          "recurring": true
         }
       ]
     },
@@ -394,6 +259,21 @@
         "2027-01-10"
       ],
       "events": [
+        {
+          "title": "Grown-Up Book Fair",
+          "start": "2027-01-09T10:00:00",
+          "end": null,
+          "venue": "Music Farm, 32 Ann St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://musicfarm.com/event/grown-up-book-fair/",
+          "description": "We\u2019re excited to announce the second annual Charleston Grown-Up Book Fair: a celebration of books, makers, and the nostalgic energy of the 90s and 00s. The event brings back the joy and wonder of book fair week, refreshed for a grown-up audience and rooted in community.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "art_fair",
+          "score": 0.92,
+          "tier": "high",
+          "recurring": false
+        },
         {
           "title": "Music Bingo",
           "start": "2027-01-08T19:00:00",
@@ -407,6 +287,21 @@
           "category": "food_festival",
           "score": 0.874,
           "tier": "high",
+          "recurring": false
+        },
+        {
+          "title": "Ice Skating on the Point",
+          "start": "2027-01-09T14:00:00",
+          "end": null,
+          "venue": "Charleston Harbor Resort & Marina, 20 Patriots Point Rd, Mt Pleasant, SC",
+          "neighborhood": "Mt Pleasant",
+          "url": "https://holycitysinner.com/entertainment/waterfront-ice-skating-rink-returns-to-mount-pleasant-for-2026/",
+          "description": "The Beach Club at Charleston Harbor Resort & Marina will once again offer \"Ice Skating on the Point,\" its seasonal waterfront ice-skating rink and Winter Wonderland attractions beginning Thanksgiving Day, Nov. 26.\u2026",
+          "price": 18.0,
+          "source": "Holy City Sinner",
+          "category": "holiday_event",
+          "score": 0.78,
+          "tier": "medium",
           "recurring": false
         },
         {
@@ -455,6 +350,36 @@
           "recurring": false
         },
         {
+          "title": "Rumours ATL: A Fleetwood Mac Tribute",
+          "start": "2027-01-09T20:00:00",
+          "end": null,
+          "venue": "Charleston Music Hall, 37 John St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://charlestonmusichall.com/event/rumours-atl-a-fleetwood-mac-tribute/",
+          "description": "Event Date Saturday, January 09 Event Times Doors Open 7:00 pm Event Starts 8:00 pm All Ages",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.547,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Holy City Fight Night: Resolution Rumble",
+          "start": "2027-01-09T15:00:00",
+          "end": null,
+          "venue": "Cannon Distillery, 1750 Signal Point Rd., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.eventbrite.com/e/holy-city-fight-night-resolution-rumble-tickets-2004449931704",
+          "description": "New year. New resolutions. Same hard-hitting action. Charleston, we're kicking off 2027 with a BANG! NEW YEAR. SAME VIOLENCE. New year. New resolutions. Same hard-hitting action.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.52,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Campbell and Sons",
           "start": "2027-01-08T18:00:00",
           "end": null,
@@ -485,6 +410,21 @@
           "recurring": false
         },
         {
+          "title": "Stingrays Home Game (Links and Rinks)",
+          "start": "2027-01-09T18:05:00",
+          "end": null,
+          "venue": "North Charleston Coliseum, 5001 Coliseum Dr, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://holycitysinner.com/sports/south-carolina-stingrays-announces-2026-27-promotional-sched/",
+          "description": "LINKS AND RINKS: Saturday, January 9 - 6:05 p.m. Fore! Join the Stingrays for a hole-in-one night of hockey featuring golf-themed entertainment, fan activities, and a unique twist on your favorite game on the ice.",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.411,
+          "tier": "low",
+          "recurring": false
+        },
+        {
           "title": "Opening Reception: A Stitch in Time \u2013 Embroidered Works by Karyn Healey and Unreal City \u2013 Mixed Media Works by Diane Bronstein",
           "start": "2027-01-08T17:00:00",
           "end": null,
@@ -492,6 +432,53 @@
           "neighborhood": "North Charleston",
           "url": "https://holycitysinner.com/entertainment/park-circle-gallery-to-exhibit-works-by-karyn-healey-and-dia/",
           "description": "The City of North Charleston\u2019s Cultural Arts Department is pleased to announce that concurrent exhibitions of embroidered works by Karyn Healey (Summerville, SC) and mixed media works by Diane Bronstein (Fletcher, NC) will be on display at Park Circle Gallery from December 30, 20\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "Fighting for Freedom: Black Craftspeople and the Pursuit of Independence",
+          "start": "2027-01-09T10:00:00",
+          "end": null,
+          "venue": "Gibbes Museum of Art, 135 Meeting St., Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://holycitysinner.com/entertainment/gibbes-museum-of-art-presents-fighting-for-freedom-black-cra/",
+          "description": "The Gibbes Museum of Art is pr Fighting for Freedom: Black Craftspeople and the Pursuit of Independence , an exhibition examining the essential yet often overlooked contributions of African American craftspeople to the history of American art, culture and the pursuit of freedom.\u2026",
+          "price": 0.0,
+          "source": "Holy City Sinner",
+          "category": "art_event",
+          "score": 0.35,
+          "tier": "low",
+          "recurring": false
+        }
+      ],
+      "overflow": [
+        {
+          "title": "Podunk Ramblers",
+          "start": "2027-01-09T18:00:00",
+          "end": null,
+          "venue": "Charleston Pour House, 1977 Maybank Hwy, James Island, SC",
+          "neighborhood": "James Island",
+          "url": "https://charlestonpourhouse.com/",
+          "description": "Podunk Ramblers Sat. 1.9.27 Chs Pour House Deck Stage 2 x sets 5pm doors /6pm show $10 advance/ dos tickets https://podunkramblers.com/ Instagram: https://www.instagram.com/podunkramblers Facebook: https://www.facebook.com/p/PodunkRamblers-61574545337725/ The Podunk Ramblers are\u2026",
+          "price": 10.0,
+          "source": "Holy City Sinner",
+          "category": "outdoor_music",
+          "score": 0.504,
+          "tier": "low",
+          "recurring": false
+        },
+        {
+          "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
+          "start": "2027-01-09T12:00:00",
+          "end": null,
+          "venue": "City Gallery, 34 Prioleau St, Charleston, SC",
+          "neighborhood": "Charleston",
+          "url": "https://citygalleryatwaterfrontpark.com/",
+          "description": "NOSTOS An Exhibition of Home, Memory, Migration and Belonging On-View: November 20, 2026 - January 24, 2027 City Gallery | 34 Prioleau Street Wednesday - Sunday | Noon - 5:00pm Opening Reception: November 20 from 5:00-7:00pm What does home mean to you? Is it a place, a memory, a\u2026",
           "price": 0.0,
           "source": "Holy City Sinner",
           "category": "art_event",
@@ -513,9 +500,7 @@
           "score": 0.297,
           "tier": "low",
           "recurring": false
-        }
-      ],
-      "overflow": [
+        },
         {
           "title": "NOSTOS: An Exhibition of Home, Memory, Migration and Belonging",
           "start": "2027-01-08T12:00:00",
@@ -562,6 +547,21 @@
           "score": 0.411,
           "tier": "low",
           "recurring": false
+        },
+        {
+          "title": "Karaoke",
+          "start": "2027-01-07T18:00:00",
+          "end": null,
+          "venue": "Striped Pig Distillery, 2225 Old School Drive, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.postandcourier.com/charleston_scene/karaoke-charleston-bangkok-lounge-dudleys-sugeys/article_0f2b00d6-450e-11ef-9074-ab9e7193dab7.html",
+          "description": "Karaoke every Thursday from 6-9 p.m.",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.39,
+          "tier": "low",
+          "recurring": true
         },
         {
           "title": "SOUL NITE: Live Music at The Burgundy Lounge",
@@ -626,6 +626,21 @@
       ],
       "recurring": [
         {
+          "title": "Saturdays at the Distillery",
+          "start": "2027-01-09T12:00:00",
+          "end": null,
+          "venue": "Firefly Distillery, 4201 Spruill Ave, North Charleston, SC",
+          "neighborhood": "North Charleston",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Spend your Saturday afternoon at Firefly with live music, great food, and plenty of room to relax. Saturdays at the Distillery is all about laid-back daytime vibes, cold cocktails, and enjoying the distillery before the night kicks in.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "brewery_event",
+          "score": 0.743,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
           "title": "Pour House Farmers Market",
           "start": "2027-01-10T11:00:00",
           "end": null,
@@ -652,6 +667,51 @@
           "source": "Manual",
           "category": "farmers_market",
           "score": 0.655,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Folly Beach Farmer's Market",
+          "start": "2027-01-09T12:00:00",
+          "end": null,
+          "venue": "1630 Folly Road, Charleston, SC",
+          "neighborhood": "Folly",
+          "url": "https://www.holycitysinner.com/charleston-weekend-events/",
+          "description": "Join us on Saturdays noon til 4pm @follybeachfarmersmarket at the historical Gullah located at 1630 Folly Road. Enjoy our \u201cLiving Arts Walk\u201d with Indigenous vendors, artisans and experiences. Saturdays beginning 4.20.24 from 12pm-4pm!",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.637,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Weekend Wine-Down",
+          "start": "2027-01-09T10:00:00",
+          "end": null,
+          "venue": "Deep Water Vineyard, 6775 Bears Bluff Rd, Wadmalaw Island, SC",
+          "neighborhood": "Wadmalaw Island",
+          "url": "https://deepwatervineyard.com/wadmalaw-island-deep-water-vineyard-events",
+          "description": "Our weekend wine-downs happen rain or shine every Saturday from 10AM-5PM, all year long. Fun stuff for you to consider when you visit our wine-down: Tastings - Offered every hour on the hour, $15 gets you a tasting of 6 samples of our wine and a souvenir stemless glass Drinks - O\u2026",
+          "price": 15.0,
+          "source": "Holy City Sinner",
+          "category": "other_drinking",
+          "score": 0.63,
+          "tier": "medium",
+          "recurring": true
+        },
+        {
+          "title": "Sea Island Farmers Market",
+          "start": "2027-01-09T09:30:00",
+          "end": null,
+          "venue": "Charleston Collegiate School, 2024 Academy Rd, John\u2019s Island, SC",
+          "neighborhood": "Charleston",
+          "url": "https://www.seaislandfarmersmarket.com/",
+          "description": "Saturdays from 9:30 a.m. - 1:30 p.m., 2024 Academy Rd, John\u2019s Island The Sea Island Farmers Market is a year-round delight for locals and visitors alike. This market offers a wide variety of fresh produce, artisanal foods and handmade crafts.\u2026",
+          "price": null,
+          "source": "Holy City Sinner",
+          "category": "farmers_market",
+          "score": 0.587,
           "tier": "medium",
           "recurring": true
         },
